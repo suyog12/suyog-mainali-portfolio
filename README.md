@@ -4,7 +4,7 @@ Personal site for Suyog Mainali: integration and data engineer at Zakipoint Heal
 
 ## Pages
 
-- `index.html`: the portfolio, one section per screen. Client automation at Zakipoint (a Monday.com board beside a run of the client setup tool), the Monday.com to Jira sync, experience, projects, teaching, tools, and education.
+- `index.html`: the portfolio, one section per screen. Client implementation and renewal at Zakipoint (a client's plan-change board beside a run of the client setup tool), client request to delivered work, experience, projects, teaching, tools, and education.
 - `experience.html`: every role in full, with all the points behind each one.
 - `resume.html`: the résumé as a page; `files/suyog-mainali-resume.pdf` is printed from it.
 - `404.html`: the not-found page GitHub Pages serves for a missing link.

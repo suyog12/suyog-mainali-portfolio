@@ -77,7 +77,7 @@
     <dt>Client delivery</dt><dd>Client discovery calls, requirements and sign-off, implementation and renewal workflows, phased rollout with rollback, vendor capacity planning, manager and handover documentation</dd>
     <dt>Leadership</dt><dd>Technical lead across four teams, mentoring (8 engineers, 3 promoted), live-incident ownership, teaching and presenting to non-technical audiences</dd>
     <dt>Languages</dt><dd>Python (FastAPI, pandas, PySpark, pytest), SQL, R, Java, Bash</dd>
-    <dt>Integrations</dt><dd>Monday.com GraphQL, Jira Cloud REST, webhooks, Redis queues, retry and dead-letter design, API rate budgeting</dd>
+    <dt>Integrations</dt><dd>Webhooks, REST and GraphQL APIs (Monday.com, Jira Cloud), Redis queues, retry and dead-letter design, API rate budgeting</dd>
     <dt>Data engineering</dt><dd>Airflow, dbt, Spark, Kafka, AWS Glue and EMR, dimensional modeling, data quality checks, HL7 v2, FHIR R4</dd>
     <dt>Databases</dt><dd>PostgreSQL, SQLite, DuckDB, BigQuery, Redshift, Snowflake, pgvector</dd>
     <dt>AI and ML</dt><dd>LangChain, LangGraph, RAG, embeddings, scikit-learn, XGBoost, model evaluation</dd>
@@ -91,7 +91,7 @@
     <ul>
       <li>Work directly with health-plan clients and their implementation managers on calls, turn each client’s implementation and renewal needs into requirements, propose options with trade-offs and get sign-off before building.</li>
       <li>Replaced a four-field approval that failed silently with one approval click that opens the engineering ticket, for clients with 100+ plans each, so client plan changes no longer get lost between teams.</li>
-      <li>Built the two-way Monday.com and Jira integration behind it from the ground up (Python, FastAPI webhooks, Redis queues, a background worker): managers and client teams stay in Monday, engineering works in Jira, comments, status and documents stay in step.</li>
+      <li>Built the integration behind it from the ground up (Python, FastAPI webhooks, Redis queues, a background worker), connecting the Monday.com workspace clients and their managers use with engineering’s Jira, so comments, status and documents stay in step.</li>
       <li>Moved clients to the new version one at a time with a tested rollback path, used when one client asked to return; built setup_client.py so each new client’s boards match the master template from day one.</li>
       <li>Owned incidents on live client data with dry runs, backups and audit trails: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
       <li>Sized API capacity from real usage, found the main source of waste and wrote the add-on request to the vendor; a 10-row import fell from 213 calls to 22 under a 25,000-calls-a-day limit.</li>
