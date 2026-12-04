@@ -152,9 +152,9 @@
 #education .certs .ic-tile { --tile-bg: #ffffff; background: #ffffff; padding: 4px; }
 #education .certs .ic-tile img { width: 100%; height: 100%; object-fit: contain; }
 #education .certs .ic-cell__meta { color: var(--ink); }
-#education .certs .ic-cell:last-child:nth-child(odd) { grid-column: span 2; }
+@media (min-width: 640px) { #education .certs .ic-cell:last-child:nth-child(odd) { grid-column: span 2; } }
 #education .certs :is(.ic-cell__name, .ic-cell__meta) { display: block; }
-@media (max-width: 639px) { #education .certs { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 639px) { #education .certs { grid-template-columns: minmax(0, 1fr); align-content: start; } }
 @media (max-width: 639px) { #experience .roles .rows__value { max-width: none; white-space: nowrap; } }
 @media (max-width: 639px) {
   #projects .tile__facts { display: none; }
