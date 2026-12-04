@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suyog Mainali résumé: integration and data engineer, Kathmandu</title>
-<meta name="description" content="Résumé of Suyog Mainali: Automation Engineer, Integrations at Zakipoint Health, part-time lecturer at Ace in Kathmandu, and eight years of healthcare data and AI engineering.">
+<title>Suyog Mainali résumé: client implementation and automation, Kathmandu</title>
+<meta name="description" content="Résumé of Suyog Mainali: client implementation and renewal automation at Zakipoint Health, eight years of healthcare data and AI, and part-time data lecturer at Ace in Kathmandu.">
 <link rel="canonical" href="https://suyog12.github.io/suyog-mainali-portfolio/resume.html">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Suyog Mainali résumé">
@@ -61,7 +61,7 @@
   <header>
     <div>
       <h1>Suyog Mainali</h1>
-      <p class="role-line">Integration and data engineer · part-time data lecturer</p>
+      <p class="role-line">Client implementation and automation · healthcare data and AI · part-time lecturer</p>
     </div>
     <p class="contact">Kathmandu, Nepal<br>
       <a href="mailto:mainalisuyog0@gmail.com">mainalisuyog0@gmail.com</a><br>
@@ -70,10 +70,12 @@
   </header>
 
   <h2>Summary</h2>
-  <p class="summary">Integration and data engineer with eight years in healthcare data, now automating client implementation and maintenance at Zakipoint Health: I join client calls, find the steps that slow a setup or its upkeep, and build the automation that removes them. Before that, five years owning data pipelines, APIs and LLM applications for a U.S. healthcare SaaS under HIPAA and SOC 2. I also teach Understanding Data, a Glasgow Caledonian University module, part-time at Ace in Kathmandu.</p>
+  <p class="summary">Eight years in healthcare data, now working directly with Zakipoint Health’s health-plan clients on implementation and renewal: I learn what each client needs, design the automation that delivers it, and own it through rollout. Before that, five years owning the data and AI layer of a U.S. healthcare SaaS under HIPAA and SOC 2, including technical leadership across four teams and mentoring eight engineers, three of them promoted to senior. I also teach Understanding Data, a Glasgow Caledonian University module, part-time at Ace in Kathmandu.</p>
 
   <h2>Skills</h2>
   <dl class="skills">
+    <dt>Client delivery</dt><dd>Client discovery calls, requirements and sign-off, implementation and renewal workflows, phased rollout with rollback, vendor capacity planning, manager and handover documentation</dd>
+    <dt>Leadership</dt><dd>Technical lead across four teams, mentoring (8 engineers, 3 promoted), live-incident ownership, teaching and presenting to non-technical audiences</dd>
     <dt>Languages</dt><dd>Python (FastAPI, pandas, PySpark, pytest), SQL, R, Java, Bash</dd>
     <dt>Integrations</dt><dd>Monday.com GraphQL, Jira Cloud REST, webhooks, Redis queues, retry and dead-letter design, API rate budgeting</dd>
     <dt>Data engineering</dt><dd>Airflow, dbt, Spark, Kafka, AWS Glue and EMR, dimensional modeling, data quality checks, HL7 v2, FHIR R4</dd>
@@ -87,14 +89,13 @@
   <section class="job">
     <div class="job__head"><p><span class="job__title">Automation Engineer, Integrations</span> <span class="job__org">· Zakipoint Health, full-time</span></p><span class="job__date">Oct 2026 – present</span></div>
     <ul>
-      <li>Automate client implementation and maintenance: join client calls, learn where setup or upkeep slows down, and build the automation that speeds it up.</li>
-      <li>Built a two-way Monday.com and Jira integration from the ground up (Python, FastAPI webhooks, Redis queues, a background worker, SQLite). Health-plan changes on Monday boards become Jira Epics, Tasks and Bugs, so managers never open Jira.</li>
-      <li>Replaced a four-field approval that failed silently with one approval click that opens the ticket, for clients with 100+ plans each.</li>
-      <li>Kept the service under a 25,000-calls-a-day API limit with pacing, a daily budget guard and batched writes; a 10-row import fell from 213 calls to 22.</li>
-      <li>Two-way sync of comments, replies, status, assignee, priority and due dates with loop prevention, duplicate guards, retries with backoff, and documents filed in AWS S3.</li>
-      <li>Wrote setup_client.py (install, migrate, sync, check, backfill) and an admin console with an audit log; moved clients to the new version one at a time with a tested rollback path.</li>
-      <li>Led clean-ups on live client data with dry runs, backups and audit trails: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
-      <li>650+ unit tests, end-to-end suites of up to 166 scenarios, 25+ versioned releases with notes, and MkDocs guides for managers, handover and deployment.</li>
+      <li>Work directly with health-plan clients and their implementation managers on calls, turn each client’s implementation and renewal needs into requirements, propose options with trade-offs and get sign-off before building.</li>
+      <li>Replaced a four-field approval that failed silently with one approval click that opens the engineering ticket, for clients with 100+ plans each, so client plan changes no longer get lost between teams.</li>
+      <li>Built the two-way Monday.com and Jira integration behind it from the ground up (Python, FastAPI webhooks, Redis queues, a background worker): managers and client teams stay in Monday, engineering works in Jira, comments, status and documents stay in step.</li>
+      <li>Moved clients to the new version one at a time with a tested rollback path, used when one client asked to return; built setup_client.py so each new client’s boards match the master template from day one.</li>
+      <li>Owned incidents on live client data with dry runs, backups and audit trails: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
+      <li>Sized API capacity from real usage, found the main source of waste and wrote the add-on request to the vendor; a 10-row import fell from 213 calls to 22 under a 25,000-calls-a-day limit.</li>
+      <li>650+ unit tests and 25+ versioned releases with notes; guides for managers, a handover guide for junior staff, and deployment runbooks.</li>
     </ul>
     <p class="stack">Python 3.12, FastAPI, Redis, SQLite, Monday.com GraphQL, Jira Cloud REST, AWS S3, EC2, GitHub Actions, pytest, MkDocs</p>
   </section>
@@ -117,10 +118,11 @@
     <div class="job__head"><p><span class="job__title">Senior AI Engineer and Data Engineer</span> <span class="job__org">· Zakipoint Health</span></p><span class="job__date">Jul 2020 – Jul 2025</span></div>
     <ul>
       <li>Owned the data and AI layer for a healthcare SaaS serving 50+ U.S. employers and health plans: claims, eligibility, provider and EHR data under HIPAA and SOC 2.</li>
+      <li>Technical lead of the Cost Estimator across four teams; mentored 8 engineers, 3 of them promoted to senior.</li>
       <li>Ran SLA-governed pipelines processing 10TB+ a day at 99.8% uptime across 200+ Airflow DAGs, with Kafka streaming for HL7 v2 and FHIR R4.</li>
       <li>Re-architected PySpark and SQL pipelines on AWS Glue and EMR, cutting failures by 60%+; dimensional models cut reporting latency from two days to under ten minutes.</li>
       <li>Built LLM applications: a LangGraph multi-agent assistant, RAG over clinical datasets, and evaluation for correctness, hallucination and latency; hybrid semantic search with pgvector under 200 ms.</li>
-      <li>250+ production APIs (Python/FastAPI and Java/Spring Boot); member-risk and churn models on 5M+ records; technical lead of the Cost Estimator across four teams; mentored 8 engineers, 3 promoted to senior.</li>
+      <li>250+ production APIs (Python/FastAPI and Java/Spring Boot); member-risk and churn models on 5M+ records used in clinical decision support for 50+ clients.</li>
     </ul>
   </section>
   <section class="job">
