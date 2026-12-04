@@ -1,1913 +1,551 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Suyog Mainali - Senior Data Engineer. 7+ years building scalable data platforms at production scale.">
-<title>Suyog Mainali - Senior Data Engineer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suyog Mainali: integration engineer and data lecturer in Kathmandu</title>
+<meta name="description" content="Suyog Mainali is an integration and data engineer in Kathmandu, Nepal. He automates client implementation at Zakipoint Health and teaches Understanding Data part-time at Ace.">
+<meta name="author" content="Suyog Mainali">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://suyog12.github.io/suyog-mainali-portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Suyog Mainali">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://suyog12.github.io/suyog-mainali-portfolio/">
+<meta property="og:title" content="Suyog Mainali, integration engineer and data lecturer">
+<meta property="og:description" content="Client automation at Zakipoint Health, data teaching at Ace, and eight years of healthcare data and AI work.">
+<meta property="og:image" content="https://suyog12.github.io/suyog-mainali-portfolio/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Suyog Mainali's portfolio: integration and data engineer">
+<meta property="profile:first_name" content="Suyog">
+<meta property="profile:last_name" content="Mainali">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Suyog Mainali, integration engineer and data lecturer">
+<meta name="twitter:description" content="Client automation at Zakipoint Health, data teaching at Ace, and eight years of healthcare data and AI work.">
+<meta name="twitter:image" content="https://suyog12.github.io/suyog-mainali-portfolio/share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#18191b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://suyog12.github.io/suyog-mainali-portfolio/#person","name":"Suyog Mainali","url":"https://suyog12.github.io/suyog-mainali-portfolio/","image":"https://suyog12.github.io/suyog-mainali-portfolio/images/suyog-portrait.jpg","jobTitle":"Automation Engineer, Integrations","description":"Integration and data engineer in Kathmandu who automates client implementation at Zakipoint Health and teaches Understanding Data part-time at Ace.","worksFor":[{"@type":"Organization","name":"Zakipoint Health"},{"@type":"EducationalOrganization","name":"Ace International Business School"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"William & Mary, Mason School of Business"},{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology"}],"address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"knowsAbout":["System integration","Workflow automation","Data engineering","Python","FastAPI","Monday.com","Jira","Healthcare data","HL7","FHIR","LangGraph","Teaching data literacy"],"sameAs":["https://www.linkedin.com/in/suyog41/","https://github.com/suyog12"]},
+{"@type":"WebSite","@id":"https://suyog12.github.io/suyog-mainali-portfolio/#website","url":"https://suyog12.github.io/suyog-mainali-portfolio/","name":"Suyog Mainali","inLanguage":"en","publisher":{"@id":"https://suyog12.github.io/suyog-mainali-portfolio/#person"}}
+]}
+</script>
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-img{display:block;max-width:100%}
-a{text-decoration:none;color:inherit}
-button{font-family:inherit;cursor:pointer;border:none;background:none}
+:root {
+  --p-bg: #18191b; --p-surface: #222427; --p-ink: #eff0f1; --p-muted: #9c9ea3;
+  --p-accent: #ff4a1f; --p-accent-ink: #18191b; --p-action: #ff4a1f; --p-action-ink: #18191b;
+  --p-inv-bg: #eff0f1; --p-inv-surface: #dedfe0; --p-inv-ink: #18191b; --p-inv-muted: #5b5c5e;
+  --p-inv-accent: #18191b; --p-inv-accent-ink: #eff0f1; --p-inv-action: #18191b; --p-inv-action-ink: #eff0f1;
+  --font-display: "Epilogue", system-ui, sans-serif;
+  --font-text: "Epilogue", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.045em;
+  --ly-scale: 0.97;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/window/fragment.css">
+<link rel="stylesheet" href="assets/ui/terminal-run/fragment.css">
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/marquee-row/moment.js">
+<style>
+/* hero collage pieces: sized in % of the collage, text in container units */
+.ly-collage { container-type: inline-size; }
+.ly-collage .ly-piece { box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 24px 48px -24px rgb(0 0 0 / .7); border: 1px solid var(--line); }
+.pc { background: var(--surface); color: var(--ink); padding: 3.4cqw; display: grid; align-content: start; gap: 2cqw; font: 400 max(13px, 2cqw)/1.35 var(--font-text); }
+.pc__head { display: flex; align-items: center; gap: 1.6cqw; font-weight: 500; font-size: max(13px, 2.2cqw); }
+.pc__head img { height: max(16px, 3cqw); width: auto; }
+.pc__row { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; padding-top: 1.6cqw; border-top: 1px solid var(--line); }
+.pc__chip { font-size: max(13px, 1.8cqw); padding: .4cqw 1.4cqw; border-radius: 99px; background: color-mix(in oklab, var(--ink) 10%, transparent); color: var(--muted); white-space: nowrap; }
+.pc__chip--go { background: color-mix(in oklab, #00c875 22%, transparent); color: #7ee2b0; }
+.pc__chip--run { background: color-mix(in oklab, var(--accent) 24%, transparent); color: #ffb39f; }
+.pc__kind { font: 500 max(13px, 1.8cqw)/1 var(--font-mono); color: var(--muted); }
+.pc__title { font: var(--display-weight) max(16px, 3.6cqw)/1.1 var(--font-display); letter-spacing: -0.02em; }
+.pc__big { font: var(--display-weight) max(22px, 4.8cqw)/1 var(--font-display); letter-spacing: -0.03em; }
+.pc__muted { color: var(--muted); }
+.pc--slide { background: var(--p-inv-bg); color: var(--p-inv-ink); padding: 4cqw; }
+.pc--slide .pc__muted { color: var(--p-inv-muted); }
+@media (max-width: 639px) { .pc__row:nth-of-type(n+5) { display: none; } }
 
-:root{
-  --bg:      #0b0b0c;
-  --bg1:     #111113;
-  --bg2:     #161618;
-  --bg3:     #1d1d20;
-  --lime:    #c6f135;
-  --lime-d:  #a8cc1e;
-  --lbg:     rgba(198,241,53,.07);
-  --lbg2:    rgba(198,241,53,.12);
-  --teal:    #2dd4bf;
-  --tbg:     rgba(45,212,191,.07);
-  --org:     #fb923c;
-  --obg:     rgba(251,146,60,.07);
-  --pur:     #a78bfa;
-  --w:       #f4f4f5;
-  --g1:      #a1a1aa;
-  --g2:      #52525b;
-  --g3:      #3f3f46;
-  --rule:    rgba(255,255,255,.07);
-  --rule2:   rgba(255,255,255,.13);
-  --sans:    'DM Sans',sans-serif;
-  --mono:    'DM Mono',monospace;
-  --side:    68px;
+/* app frame (sections-library app-frame recipe) */
+.app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
+.app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
+.app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+.app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
+.app .ui-win__crumb img { height: 14px; width: auto; margin-right: 6px; vertical-align: -2px; }
+@media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+@media (max-width: 1023px) {
+  .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  .app > .app__pane--list { max-height: 252px; }
+  .app > .app__pane--list::after { display: none; }
+  .app .ui-win__side { display: none; }
+  .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
+  .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
 }
-
-body{font-family:var(--sans);background:var(--bg);color:var(--w);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.6}
-::-webkit-scrollbar{width:2px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--lime)}
-
-/*  Scroll progress  */
-#prog{position:fixed;top:0;left:var(--side);right:0;height:2px;background:var(--lime);transform-origin:left;transform:scaleX(0);z-index:1000;transition:transform .08s linear}
-
-.side{
-  position:fixed;left:0;top:0;bottom:0;width:var(--side);
-  border-right:1px solid var(--rule);
-  display:flex;flex-direction:column;align-items:center;
-  justify-content:space-between;padding:24px 0;
-  background:var(--bg);z-index:800;
-}
-.side-brand{
-  font-family:var(--mono);font-size:10px;color:var(--lime);
-  letter-spacing:.1em;writing-mode:vertical-rl;
-  transform:rotate(180deg);white-space:nowrap;
-}
-.side-dots{display:flex;flex-direction:column;gap:14px;align-items:center}
-.dot{
-  width:7px;height:7px;border-radius:50%;
-  background:var(--g3);cursor:pointer;transition:all .3s;
-  position:relative;
-}
-.dot.on{background:var(--lime);box-shadow:0 0 10px var(--lime)}
-.dot::after{
-  content:attr(data-lbl);
-  position:absolute;left:18px;top:50%;transform:translateY(-50%);
-  font-family:var(--mono);font-size:10px;color:var(--lime);
-  white-space:nowrap;opacity:0;pointer-events:none;
-  transition:opacity .2s;background:var(--bg1);
-  padding:3px 8px;border-radius:4px;border:1px solid var(--rule2);
-}
-.dot:hover::after{opacity:1}
-.side-soc{display:flex;flex-direction:column;gap:12px;align-items:center}
-.soc-a{color:var(--g2);transition:color .2s;display:flex;align-items:center;justify-content:center}
-.soc-a:hover{color:var(--lime)}
-.soc-a svg{width:15px;height:15px;fill:currentColor}
-
-/*  MAIN + TOPBAR  */
-.main{margin-left:var(--side)}
-.topbar{
-  position:fixed;top:0;left:var(--side);right:0;z-index:700;
-  height:54px;display:flex;align-items:center;justify-content:space-between;
-  padding:0 52px;
-  border-bottom:1px solid var(--rule);
-  background:rgba(11,11,12,.92);backdrop-filter:blur(18px);
-}
-.tb-links{display:flex;gap:2px}
-.tb-links a{
-  font-family:var(--mono);font-size:11px;color:var(--g1);
-  padding:5px 12px;border-radius:4px;letter-spacing:.04em;
-  transition:all .15s;
-}
-.tb-links a:hover,.tb-links a.on{color:var(--lime);background:var(--lbg)}
-.tb-cta{
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  padding:7px 18px;border-radius:4px;letter-spacing:.04em;
-  border:1px solid var(--lime);color:var(--lime);
-  transition:all .18s;
-}
-.tb-cta:hover{background:var(--lime);color:var(--bg)}
-
-/*  SECTION BASE 
-   Figma pattern: each section has oversized ghost number (top-right),
-   hairline top border, section label row, large heading
- */
-.sec{min-height:100vh;padding:88px 52px 72px;border-top:1px solid var(--rule);position:relative}
-.sec-inner{max-width:1040px;margin:0 auto}
-/* Ghost number — Figma template #2 signature element */
-.gn{
-  position:absolute;top:52px;right:52px;
-  font-family:var(--mono);font-size:clamp(100px,13vw,172px);
-  font-weight:300;color:rgba(255,255,255,.025);
-  line-height:1;user-select:none;pointer-events:none;letter-spacing:-.04em;
-}
-.sec-lbl{
-  display:flex;align-items:center;gap:14px;
-  font-family:var(--mono);font-size:11px;color:var(--lime);
-  letter-spacing:.14em;text-transform:uppercase;
-  margin-bottom:36px;
-}
-.sec-lbl span{font-size:10px;color:var(--g2)}
-.sec-lbl::after{content:'';flex:1;height:1px;background:var(--rule)}
-.sec-h{
-  font-size:clamp(34px,5vw,64px);font-weight:700;
-  letter-spacing:-.03em;line-height:1.08;margin-bottom:52px;
-}
-.sec-h em{font-style:normal;color:var(--lime)}
-.sec-h .dim{color:var(--g2)}
-
-/* Reveal */
-.rev{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-.rev.in{opacity:1;transform:none}
-.d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}.d4{transition-delay:.28s}
-
-/*  HERO  */
-#hero{
-  min-height:100vh;padding:0 52px;
-  display:flex;flex-direction:column;justify-content:center;
-  border-top:none;position:relative;overflow:hidden;
-}
-/* Figma template 3: diagonal half-split with dot grid */
-#hero::before{content:'';position:absolute;top:0;right:0;width:46%;height:100%;border-left:1px solid var(--rule);pointer-events:none}
-.hero-dotgrid{
-  position:absolute;right:5%;top:50%;transform:translateY(-50%);
-  width:200px;height:200px;
-  background-image:radial-gradient(circle,var(--rule2) 1.2px,transparent 1.2px);
-  background-size:22px 22px;pointer-events:none;
-}
-.hero-avail{
-  display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--mono);font-size:11px;color:var(--lime);
-  padding:5px 14px;border-radius:100px;
-  background:var(--lbg);border:1px solid rgba(198,241,53,.2);
-  margin-bottom:28px;letter-spacing:.06em;
-  opacity:0;animation:fu .6s .1s ease both;
-}
-.avdot{width:6px;height:6px;border-radius:50%;background:var(--lime);animation:blink 1.8s infinite;flex-shrink:0}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.18}}
-@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-
-/* Hero name — Figma: solid first, hollow/outline second */
-.hero-nm{
-  font-size:clamp(52px,9vw,116px);font-weight:800;
-  line-height:.96;letter-spacing:-.04em;margin-bottom:14px;
-  opacity:0;animation:fu .7s .2s ease both;
-}
-.hero-nm .solid{display:block;color:var(--w)}
-.hero-nm .hollow{
-  display:block;color:transparent;
-  -webkit-text-stroke:1.5px rgba(255,255,255,.2);
-}
-.hero-title{
-  font-size:clamp(16px,2.2vw,24px);font-weight:400;
-  color:var(--g1);letter-spacing:-.01em;margin-bottom:36px;
-  opacity:0;animation:fu .7s .32s ease both;
-}
-.hero-title strong{color:var(--w);font-weight:600}
-.hero-desc{
-  font-size:15px;color:var(--g1);line-height:1.78;
-  max-width:500px;margin-bottom:44px;
-  opacity:0;animation:fu .7s .42s ease both;
-}
-.hero-btns{
-  display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px;
-  opacity:0;animation:fu .7s .52s ease both;
-}
-.btn-lime{
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  padding:12px 26px;border-radius:5px;letter-spacing:.04em;
-  background:var(--lime);color:var(--bg);transition:all .18s;
-}
-.btn-lime:hover{background:var(--lime-d);transform:translateY(-1px)}
-.btn-ghost{
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  padding:11px 26px;border-radius:5px;letter-spacing:.04em;
-  border:1px solid var(--rule2);color:var(--g1);transition:all .18s;
-}
-.btn-ghost:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-1px)}
-.hero-stats{
-  display:flex;gap:0;padding-top:36px;border-top:1px solid var(--rule);
-  opacity:0;animation:fu .7s .62s ease both;flex-wrap:wrap;
-}
-.hst{flex:1;min-width:120px;padding-right:28px;border-right:1px solid var(--rule)}
-.hst:last-child{border-right:none;padding-right:0}
-.hst:not(:first-child){padding-left:28px}
-.hst-n{font-size:32px;font-weight:800;letter-spacing:-.04em;color:var(--w);line-height:1;margin-bottom:5px}
-.hst-l{font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.07em;line-height:1.4}
-
-/* Hero pipeline card */
-.hero-card{
-  position:absolute;right:72px;top:50%;transform:translateY(-50%);
-  width:310px;background:var(--bg2);border:1px solid var(--rule2);
-  border-radius:12px;padding:22px;
-  opacity:0;animation:fu .8s .38s ease both;
-}
-.hc-photo{width:46px;height:46px;border-radius:10px;object-fit:cover;border:1px solid var(--rule2);margin-bottom:16px}
-.hc-lbl{
-  font-family:var(--mono);font-size:9px;color:var(--g2);
-  letter-spacing:.1em;text-transform:uppercase;
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:14px;
-}
-.hc-live{color:var(--lime);display:flex;align-items:center;gap:5px}
-.hc-live::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--lime);animation:blink 1.5s infinite}
-.pipe-r{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:8px}
-.pn{
-  font-family:var(--mono);font-size:10.5px;font-weight:500;
-  color:var(--g1);padding-bottom:2px;
-  border-bottom:1.5px solid var(--g3);
-  white-space:nowrap;
-}
-.pn-s{color:var(--org);border-color:rgba(251,146,60,.5)}
-.pn-p{color:var(--teal);border-color:rgba(45,212,191,.5)}
-.pn-g{color:var(--lime);border-color:rgba(198,241,53,.5)}
-.pn-a{color:var(--pur);border-color:rgba(167,139,250,.5)}
-.pn-u{color:var(--g1);border-color:var(--g3)}
-.arr{color:var(--g3);font-family:var(--mono);font-size:11px;flex-shrink:0;padding:0 2px}
-.hc-sep{height:1px;background:var(--rule);margin:14px 0}
-.hc-ms{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
-.hcm{background:rgba(255,255,255,.04);border:1px solid var(--rule);border-radius:8px;padding:10px;text-align:center}
-.hcm-v{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--lime);display:block}
-.hcm-k{font-family:var(--mono);font-size:9px;color:var(--g2);display:block;margin-top:2px}
-
-/*  MARQUEE  */
-.mq{overflow:hidden;height:42px;display:flex;align-items:center;background:var(--bg1);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.mq-inner{display:flex;animation:mq 36s linear infinite;white-space:nowrap}
-@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.mq-it{
-  display:inline-flex;align-items:center;gap:26px;
-  font-family:var(--mono);font-size:10px;
-  color:var(--g2);letter-spacing:.08em;text-transform:uppercase;
-  padding:0 44px;border-right:1px solid var(--rule);flex-shrink:0;
-}
-.mdot{width:4px;height:4px;border-radius:50%;background:var(--lime);flex-shrink:0}
-
-/*  KPI STRIP  */
-/* Figma pattern: horizontal cells separated by hairlines, no background color */
-.kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--bg1)}
-.kpi-c{padding:40px 36px;border-right:1px solid var(--rule);transition:background .2s;cursor:default}
-.kpi-c:last-child{border-right:none}
-.kpi-c:hover{background:var(--bg2)}
-.kpi-n{font-size:48px;font-weight:800;letter-spacing:-.04em;color:var(--w);line-height:1;margin-bottom:8px}
-.kpi-l{font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.07em;line-height:1.5}
-
-/*  ANALYTICS  */
-#analytics{background:var(--bg)}
-/* Figma: grid with 1px gap as divider, no shadows, no rounded corners */
-.cg2{display:grid;grid-template-columns:7fr 5fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:1px}
-.cg3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.cbox{background:var(--bg1);padding:24px}
-.cbox-hd{
-  display:flex;align-items:flex-start;justify-content:space-between;
-  padding-bottom:16px;border-bottom:1px solid var(--rule);
-  margin-bottom:18px;gap:10px;flex-wrap:wrap;
-}
-.cbox-ttl{font-size:13px;font-weight:600;color:var(--w);margin-bottom:3px}
-.cbox-sub{font-family:var(--mono);font-size:10px;color:var(--g2)}
-.ctabs{display:flex;gap:3px}
-.ct{
-  font-family:var(--mono);font-size:10px;
-  padding:5px 11px;border-radius:4px;
-  border:1px solid var(--rule2);color:var(--g2);transition:all .15s;
-}
-.ct:hover{color:var(--g1)}
-.ct.on{background:var(--lbg);border-color:rgba(198,241,53,.3);color:var(--lime)}
-.cleg{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
-.cl{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;color:var(--g2)}
-.clsw{width:14px;height:2px;border-radius:1px;flex-shrink:0}
-.mr{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--rule);font-size:12.5px}
-.mr:last-child{border-bottom:none}
-.mr-l{color:var(--g1)}
-.mr-r{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;color:var(--w)}
-.pb{width:52px;height:2px;background:var(--rule2);border-radius:1px;overflow:hidden;flex-shrink:0}
-.pbf{height:100%;border-radius:1px;width:0;transition:width 1.3s cubic-bezier(.16,1,.3,1)}
-.pbl{background:var(--lime)}.pbt{background:var(--teal)}.pbo{background:var(--org)}
-
-/*  EXPERIENCE  */
-/* Figma template 2: full-width rows, left border accent on hover/open */
-#experience{background:var(--bg1)}
-.exp-list{border:1px solid var(--rule);border-bottom:none}
-.exp-row{
-  border-bottom:1px solid var(--rule);
-  position:relative;overflow:hidden;transition:background .2s;
-}
-.exp-row::before{
-  content:'';position:absolute;left:0;top:0;bottom:0;width:3px;
-  background:var(--lime);transform:scaleY(0);transform-origin:top;
-  transition:transform .4s cubic-bezier(.16,1,.3,1);
-}
-.exp-row.open::before,.exp-row:hover::before{transform:scaleY(1)}
-.exp-row.open{background:var(--bg2)}
-.exp-trig{
-  display:grid;grid-template-columns:180px 1fr auto auto;
-  align-items:center;gap:20px;
-  padding:26px 28px 26px 30px;
-  cursor:pointer;user-select:none;
-}
-.exp-yr{font-family:var(--mono);font-size:10.5px;color:var(--g2);letter-spacing:.05em}
-.exp-cw{display:flex;align-items:center;gap:14px}
-.exp-logo{width:36px;height:36px;border-radius:8px;object-fit:contain;background:#fff;padding:3px;border:1px solid var(--rule2);flex-shrink:0}
-.exp-co{font-size:17px;font-weight:700;color:var(--w);margin-bottom:2px}
-.exp-role{font-family:var(--mono);font-size:11px;color:var(--g1)}
-.exp-bge{
-  font-family:var(--mono);font-size:10px;letter-spacing:.05em;
-  padding:4px 12px;border-radius:100px;border:1px solid;white-space:nowrap;
-}
-.eg-lime{background:var(--lbg);border-color:rgba(198,241,53,.22);color:var(--lime)}
-.eg-teal{background:var(--tbg);border-color:rgba(45,212,191,.22);color:var(--teal)}
-.eg-gray{background:rgba(255,255,255,.04);border-color:var(--rule2);color:var(--g1)}
-.exp-chev{
-  width:26px;height:26px;border-radius:5px;
-  border:1px solid var(--rule);display:flex;align-items:center;
-  justify-content:center;font-size:10px;color:var(--g2);
-  transition:all .3s;flex-shrink:0;
-}
-.exp-row.open .exp-chev{transform:rotate(180deg);border-color:rgba(198,241,53,.28);color:var(--lime)}
-.exp-body{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.16,1,.3,1)}
-.exp-body.open{max-height:2400px}
-.exp-cnt{padding:0 30px 28px}
-.exp-rule{height:1px;background:var(--rule);margin-bottom:18px}
-.exp-intro{
-  font-size:13px;color:var(--g1);line-height:1.75;font-style:italic;
-  padding:13px 18px;border-left:2px solid var(--lime);
-  background:var(--lbg);border-radius:0 5px 5px 0;margin-bottom:18px;
-}
-.exp-ul{display:flex;flex-direction:column;gap:10px;margin-bottom:18px}
-.exp-li{font-size:13.5px;color:var(--g1);line-height:1.7;padding-left:18px;position:relative}
-.exp-li::before{content:'';position:absolute;left:0;top:10px;width:6px;height:1px;background:var(--lime)}
-.exp-li strong{color:var(--w);font-weight:600}
-.exp-tags{display:flex;flex-wrap:wrap;gap:6px}
-.etag{font-family:var(--mono);font-size:10px;padding:4px 10px;border-radius:3px;background:rgba(255,255,255,.04);color:var(--g2);border:1px solid var(--rule)}
-
-/*  PROJECTS  */
-#projects{background:var(--bg)}
-.pf-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:36px}
-.pf{
-  font-family:var(--mono);font-size:11px;
-  padding:7px 17px;border-radius:4px;letter-spacing:.04em;
-  border:1px solid var(--rule2);color:var(--g2);transition:all .15s;
-}
-.pf:hover{border-color:var(--lime);color:var(--lime)}
-.pf.on{background:var(--lime);color:var(--bg);border-color:var(--lime)}
-/*  Featured project spotlight — full-width hero card  */
-.pc-spotlight{
-  background:var(--bg1);border:1px solid rgba(198,241,53,.22);
-  border-radius:0;display:grid;
-  grid-template-columns:1fr 1fr;
-  min-height:320px;
-  margin-bottom:1px;
-  transition:border-color .2s;
-}
-.pc-spotlight:hover{border-color:rgba(198,241,53,.45)}
-.pcs-img{
-  width:100%;height:100%;min-height:280px;
-  object-fit:cover;filter:grayscale(15%);display:block;
-}
-.pcs-img-ph{
-  width:100%;min-height:280px;
-  background:linear-gradient(135deg,var(--bg3) 0%,#0d1a0d 100%);
-  display:flex;align-items:flex-end;padding:32px;
-  position:relative;overflow:hidden;
-}
-.pcs-ph-glow{position:absolute;top:-60px;right:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(198,241,53,.07) 0%,transparent 70%)}
-.pcs-ph-n{font-size:28px;font-weight:700;color:var(--w);line-height:1.2;position:relative}
-.pcs-body{
-  padding:32px;display:flex;flex-direction:column;
-  justify-content:space-between;
-}
-.pcs-eyebrow{
-  font-family:var(--mono);font-size:9px;color:var(--lime);
-  letter-spacing:.14em;text-transform:uppercase;
-  margin-bottom:12px;display:flex;align-items:center;gap:8px;
-}
-.pcs-eyebrow::before{content:'';width:16px;height:1px;background:var(--lime)}
-.pcs-title{font-size:22px;font-weight:700;color:var(--w);margin-bottom:14px;line-height:1.25;letter-spacing:-.02em}
-.pcs-desc{font-size:13px;color:var(--g1);line-height:1.72;margin-bottom:20px;flex:1}
-.pcs-arch{
-  display:flex;flex-wrap:wrap;align-items:center;gap:6px;
-  padding:12px;background:rgba(255,255,255,.03);
-  border:1px solid var(--rule);border-radius:3px;margin-bottom:16px;
-}
-.pcs-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:20px}
-.pcs-foot{display:flex;gap:8px;flex-wrap:wrap}
-.pcs-pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.pcs-pill{
-  position:relative;
-  font-family:var(--mono);font-size:10px;font-weight:500;
-  padding:5px 13px;border-radius:100px;cursor:default;
-  letter-spacing:.05em;transition:all .18s;
-}
-.pcs-pill-users{
-  background:rgba(198,241,53,.08);border:1px solid rgba(198,241,53,.25);color:var(--lime);
-}
-.pcs-pill-future{
-  background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.25);color:var(--pur);
-}
-.pcs-pill:hover .pcs-popup{opacity:1;transform:translateY(0);pointer-events:auto}
-.pcs-popup{
-  position:absolute;bottom:calc(100% + 10px);left:0;
-  width:320px;
-  background:var(--bg2);
-  border:1px solid var(--rule2);
-  border-radius:8px;
-  padding:18px;
-  opacity:0;transform:translateY(6px);
-  transition:all .22s cubic-bezier(.16,1,.3,1);
-  pointer-events:none;
-  z-index:200;
-  box-shadow:0 16px 48px rgba(0,0,0,.5);
-}
-.pcs-popup::before{
-  content:'';position:absolute;bottom:-5px;left:18px;
-  width:9px;height:9px;background:var(--bg2);
-  border-right:1px solid var(--rule2);border-bottom:1px solid var(--rule2);
-  transform:rotate(45deg);
-}
-.pp-ttl{
-  font-family:var(--mono);font-size:9px;letter-spacing:.12em;
-  text-transform:uppercase;margin-bottom:12px;
-  padding-bottom:9px;border-bottom:1px solid var(--rule);
-}
-.pp-ttl-users{color:var(--lime)}
-.pp-ttl-future{color:var(--pur)}
-.pp-row{display:flex;gap:10px;margin-bottom:9px;align-items:flex-start}
-.pp-row:last-child{margin-bottom:0}
-.pp-dot{
-  width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:5px;
-}
-.pp-dot-users{background:var(--lime)}
-.pp-dot-future{background:var(--pur)}
-.pp-text{font-size:11.5px;color:var(--g1);line-height:1.55}
-.pp-text strong{color:var(--w);font-weight:600}
-/* UBPR ratio table */
-.ubpr-table{
-  font-family:var(--mono);font-size:10px;
-  border:1px solid var(--rule);border-radius:4px;
-  overflow:hidden;margin-bottom:16px;
-}
-.ubpr-row{
-  display:grid;grid-template-columns:1fr 1px 1fr;
-  border-bottom:1px solid var(--rule);
-}
-.ubpr-row:last-child{border-bottom:none}
-.ubpr-row.ubpr-hd{background:rgba(255,255,255,.03)}
-.ubpr-cell{padding:7px 10px;color:var(--g1)}
-.ubpr-cell.dim{color:var(--g2);font-size:9px}
-.ubpr-cell strong{color:var(--lime)}
-.ubpr-div{background:var(--rule)}
-/* Second spotlight (Lackey) — muted accent */
-.pc-spotlight.spot2{border-color:rgba(45,212,191,.2)}
-.pc-spotlight.spot2:hover{border-color:rgba(45,212,191,.4)}
-.pc-spotlight .pcs-img ~ .pcs-img-ph{display:none}
-.pc-spotlight .pcs-img-ph{display:flex}
-/* Second spotlight (Lackey) — muted teal accent */
-.pc-spotlight.spot2{border-color:rgba(45,212,191,.2)}
-.pc-spotlight.spot2:hover{border-color:rgba(45,212,191,.4)}
-.pc-spotlight.spot2 .pcs-eyebrow{color:var(--teal)}
-.pc-spotlight.spot2 .pcs-eyebrow::before{background:var(--teal)}
-
-/* Section divider between featured and supporting */
-.proj-divider{
-  display:flex;align-items:center;gap:16px;
-  margin:32px 0 20px;
-  font-family:var(--mono);font-size:10px;color:var(--g2);
-  letter-spacing:.1em;text-transform:uppercase;
-}
-/*  PROJECT SELECTOR  */
-.proj-sel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule2);border:1px solid var(--rule2);margin-bottom:1px}
-.proj-sel-card{background:var(--bg1);padding:20px 22px;cursor:pointer;position:relative;transition:background .2s;border-top:2px solid transparent}
-.proj-sel-card:hover{background:var(--bg2)}
-.proj-sel-card.active{background:var(--bg2);border-top-color:var(--lime)}
-.proj-sel-badge{display:inline-block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:var(--lbg);color:var(--lime);border:1px solid rgba(198,241,53,.2);margin-bottom:10px}
-.proj-sel-badge.lackey-badge{background:var(--tbg);color:var(--teal);border-color:rgba(45,212,191,.2)}
-.proj-sel-badge.ssrm-badge{background:var(--obg);color:var(--org);border-color:rgba(251,146,60,.2)}
-.proj-sel-badge.ent-badge{background:rgba(167,139,250,.07);color:var(--pur);border-color:rgba(167,139,250,.2)}
-.proj-sel-cat{font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.05em;margin-bottom:6px}
-.proj-sel-name{font-size:14px;font-weight:700;color:var(--w);line-height:1.3;margin-bottom:10px}
-.proj-sel-tags{display:flex;flex-wrap:wrap;gap:4px}
-.proj-sel-tags span{font-family:var(--mono);font-size:9px;color:var(--g2);background:rgba(255,255,255,.04);border:1px solid var(--rule);padding:2px 7px;border-radius:3px}
-.proj-sel-card.active .proj-sel-tags span{color:var(--lime);border-color:rgba(198,241,53,.15)}
-
-/* Detail panel */
-.proj-detail-panel{border:1px solid var(--rule2);background:var(--bg1)}
-.proj-detail{display:none;grid-template-columns:1fr 320px;gap:0}
-.proj-detail.active{display:grid}
-.proj-detail-left{padding:32px 36px;border-right:1px solid var(--rule)}
-.proj-detail-right{padding:28px 24px;background:var(--bg2)}
-.proj-detail-eyebrow{font-family:var(--mono);font-size:10px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.proj-detail-eyebrow::before{content:'';width:14px;height:1px;background:var(--lime)}
-.proj-detail-title{font-size:20px;font-weight:700;color:var(--w);letter-spacing:-.02em;line-height:1.2;margin-bottom:14px}
-.proj-detail-desc{font-size:13px;color:var(--g1);line-height:1.75;margin-bottom:20px}
-.proj-detail-arch{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:12px 14px;background:rgba(255,255,255,.03);border:1px solid var(--rule);border-radius:3px;margin-bottom:20px}
-.proj-detail-foot{display:flex;gap:8px}
-.proj-detail-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:16px}
-.proj-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:16px}
-.proj-stat{background:var(--bg1);padding:16px 14px}
-.proj-stat-v{font-family:var(--mono);font-size:18px;font-weight:600;color:var(--lime);line-height:1;margin-bottom:4px}
-.proj-stat-l{font-family:var(--mono);font-size:9px;color:var(--g2);letter-spacing:.05em;line-height:1.4}
-
-/*  RESUME CARDS  */
-.resume-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:28px}
-.resume-role-card{background:var(--bg1);padding:24px 20px;transition:background .2s}
-.resume-role-card:hover{background:var(--bg2)}
-.rrc-icon{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--lime);letter-spacing:.1em;padding:3px 9px;background:var(--lbg);border:1px solid rgba(198,241,53,.18);border-radius:3px;display:inline-block;margin-bottom:14px}
-.rrc-title{font-size:15px;font-weight:700;color:var(--w);margin-bottom:4px}
-.rrc-level{font-family:var(--mono);font-size:10px;color:var(--lime);letter-spacing:.06em;margin-bottom:10px}
-.rrc-desc{font-size:12px;color:var(--g2);line-height:1.6}
-
-/* Responsive overrides */
-@media(max-width:1024px){
-  .proj-sel-grid{grid-template-columns:1fr 1fr}
-  .proj-detail{grid-template-columns:1fr}
-  .proj-detail-left{border-right:none;border-bottom:1px solid var(--rule)}
-  .resume-cards{grid-template-columns:1fr 1fr}
-}
-@media(max-width:600px){
-  .proj-sel-grid{grid-template-columns:1fr}
-  .resume-cards{grid-template-columns:1fr}
-  .proj-stat-grid{grid-template-columns:1fr 1fr}
+@media (max-width: 639px) {
+  .app.ui { grid-template-rows: minmax(0, 1fr); }
+  .app > .app__pane--list { display: none; }
+  .app > .app__pane + .app__pane { border-top: 0; }
 }
 
-.proj-divider::before,.proj-divider::after{
-  content:'';flex:1;height:1px;background:var(--rule);
-}
+/* sync: facts beside the diagram */
+#sync .panel, #experience .panel { --p-h: 360px; aspect-ratio: auto; height: var(--p-h); }
+@media (min-width: 1024px) and (max-width: 1279px) { #sync .panel, #experience .panel { --p-h: 320px; } .roles > li { padding-block: var(--s-3); } }
+#sync .rows__value { font: var(--display-weight) var(--t-h3)/1 var(--font-display); letter-spacing: -0.02em; color: var(--ink); }
+@media (max-width: 639px) { #sync .panel { --p-h: 300px; } }
 
-/* Academic projects subsection */
-.proj-academic-label{
-  display:flex;align-items:center;gap:16px;
-  margin:28px 0 16px;
-  font-family:var(--mono);font-size:10px;color:var(--g2);
-  letter-spacing:.1em;text-transform:uppercase;
-}
-.proj-academic-label::after{content:'';flex:1;height:1px;background:var(--rule)}
+/* diagrams sit on the lit panel ground: drawn in the inverse ink so labels read */
+.panel .dg { --ink: var(--p-inv-ink); --muted: var(--p-inv-muted); --card: #f6f4ef; --frag: #ffffff; }
+/* experience: a logo tile at the start of each row */
+.roles > li { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-4); }
+@media (min-width: 640px) and (max-width: 1023px) { #experience { --h: 2 } }
+@media (max-width: 639px) { #experience .panel, #sync .panel { --p-h: 280px; } }
+.roles .rows__name, .roles .roles__org { grid-column: 1; }
+.roles .rows__value { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.roles .roles__org { font-size: var(--t-small); }
+.roles .ic-tile img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.roles .ic-tile--glyph { --tile-bg: var(--p-inv-bg); background: var(--p-inv-bg); font: 500 16px/1 var(--font-display); color: var(--p-inv-ink); }
+@media (max-width: 639px) { .roles > li { grid-template-columns: minmax(0, 1fr); } .roles .rows__value { grid-column: 1; grid-row: auto; text-align: left; } }
 
-/* Dynamic grid — auto-fit, max 3 cols, cards carry own borders, no ghost dividers */
-.pg{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:0;
-}
-/* Cards use outline borders so adjacent cards share 1px visually */
-.pc{
-  background:var(--bg1);display:flex;flex-direction:column;
-  position:relative;overflow:hidden;transition:background .2s;
-  outline:1px solid var(--rule);
-  outline-offset:-1px;
-}
-.pc:hover{background:var(--bg2)}
-.pc.feat{grid-column:span 2}
-.pc.gone{display:none!important}
-.pc-num{position:absolute;top:14px;left:18px;font-family:var(--mono);font-size:10px;color:var(--g3);letter-spacing:.05em}
-.pc-img{width:100%;height:192px;object-fit:cover;filter:grayscale(20%)}
-.pc.feat .pc-img{height:234px}
-.pc-ph{
-  width:100%;height:192px;background:var(--bg3);
-  display:flex;flex-direction:column;justify-content:flex-end;
-  padding:22px;position:relative;overflow:hidden;
-}
-.pc.feat .pc-ph{height:234px}
-.pc-ph-glow{position:absolute;bottom:-40px;right:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,var(--lbg) 0%,transparent 70%)}
-.pc-ph-cat{font-family:var(--mono);font-size:9px;color:var(--g2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}
-.pc-ph-n{font-size:20px;font-weight:700;color:var(--w);line-height:1.2}
-.pc-body{padding:20px;flex:1;display:flex;flex-direction:column}
-.pc-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:8px;gap:8px}
-.pc-title{font-size:14.5px;font-weight:600;color:var(--w);line-height:1.3}
-.pc-desc{font-size:12.5px;color:var(--g1);line-height:1.65;margin-bottom:12px;flex:1}
-.pc-arch{
-  display:flex;flex-wrap:wrap;align-items:center;gap:4px;
-  padding:9px 11px;background:rgba(255,255,255,.03);
-  border:1px solid var(--rule);border-radius:3px;margin-bottom:11px;
-}
-.al{font-family:var(--mono);font-size:9px;color:var(--g3);margin-right:3px}
-.an{font-family:var(--mono);font-size:9.5px;font-weight:500;padding-bottom:1.5px;border-bottom:1.5px solid;white-space:nowrap}
-.an-a{color:var(--org);border-color:rgba(251,146,60,.45)}
-.an-b{color:var(--teal);border-color:rgba(45,212,191,.45)}
-.an-g{color:var(--lime);border-color:rgba(198,241,53,.4)}
-.an-p{color:var(--pur);border-color:rgba(167,139,250,.4)}
-.an-x{color:var(--g1);border-color:var(--g3)}
-.parr{color:var(--g3);font-size:10px;flex-shrink:0}
-.pc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
-.ptag{font-family:var(--mono);font-size:10px;padding:3px 9px;border-radius:3px;background:rgba(255,255,255,.04);color:var(--g2);border:1px solid var(--rule)}
-.pc-how{
-  display:none;font-size:12px;color:var(--g1);line-height:1.7;
-  padding:11px 13px;background:var(--lbg);
-  border:1px solid rgba(198,241,53,.1);border-radius:3px;margin-bottom:12px;
-}
-.pc-how > strong{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:8px}
-.pc-how-body strong{color:var(--w);font-weight:600}
-.pc.exp .pc-how{display:block}
-.pc-foot{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--rule);margin-top:auto}
-.pc-links{display:flex;gap:6px}
-.plb{font-family:var(--mono);font-size:11px;font-weight:500;padding:7px 14px;border-radius:4px;transition:all .15s}
-.plb-g{background:var(--lime);color:var(--bg)}.plb-g:hover{background:var(--lime-d)}
-.plb-b{border:1px solid var(--rule2);color:var(--g1)}.plb-b:hover{border-color:var(--lime);color:var(--lime)}
-.exp-btn{font-family:var(--mono);font-size:10px;color:var(--g2);padding:5px 10px;border-radius:3px;border:1px solid var(--rule);transition:all .15s}
-.exp-btn:hover{background:var(--lbg);color:var(--lime);border-color:rgba(198,241,53,.2)}
-.sbg{font-family:var(--mono);font-size:9.5px;padding:3px 9px;border-radius:100px;border:1px solid;flex-shrink:0}
-.sb-g{background:var(--lbg);border-color:rgba(198,241,53,.2);color:var(--lime)}
-.sb-t{background:var(--tbg);border-color:rgba(45,212,191,.2);color:var(--teal)}
-.sb-x{background:rgba(255,255,255,.04);border-color:var(--rule);color:var(--g2)}
-.sb-o{background:var(--obg);border-color:rgba(251,146,60,.2);color:var(--org)}
+/* projects: screenshots sit top-aligned in their frames */
+#projects .tile__media img { object-position: 50% 0; }
+#builds a { color: var(--ink); }
+#builds > li { padding-block: 10px; }
+#builds > li:first-child { padding-top: 0; }
+@media (min-width: 1024px) and (max-width: 1279px) { #projects .tile__facts, #builds > li > p { display: none; } #projects .tile__media { aspect-ratio: 16 / 10; } }
+@media (max-width: 639px) { #builds > li > p { display: none; } #builds .rows__name { min-height: 44px; display: inline-flex; align-items: center; } }
+@media (min-width: 640px) and (max-width: 1023px) { #projects .tile { grid-column: auto / span 6; } #projects .grid > .tile:nth-child(3) { display: none; } }
 
-/*  SKILLS  */
-/* Figma template 1: category label column + tag cloud column */
-#skills{background:var(--bg1)}
-.sk-table{border:1px solid var(--rule);border-bottom:none}
-.sk-row{display:grid;grid-template-columns:200px 1fr;border-bottom:1px solid var(--rule)}
-.sk-cat{
-  font-family:var(--mono);font-size:10px;color:var(--g2);
-  letter-spacing:.1em;text-transform:uppercase;
-  padding:20px 22px;border-right:1px solid var(--rule);
-  display:flex;align-items:center;background:var(--bg);
-}
-.sk-tags{display:flex;flex-wrap:wrap;gap:8px;padding:16px 22px;align-items:center}
-.stag{
-  font-family:var(--mono);font-size:11px;
-  padding:6px 14px;border-radius:4px;
-  background:rgba(255,255,255,.04);color:var(--g1);border:1px solid var(--rule2);
-  transition:all .15s;
-}
-.stag:hover{background:var(--lbg);color:var(--lime);border-color:rgba(198,241,53,.28)}
-.stag.hi{background:var(--lbg);color:var(--lime);border-color:rgba(198,241,53,.28)}
-.stag.wm{background:var(--tbg);color:var(--teal);border-color:rgba(45,212,191,.28)}
-/* Skill bars */
-.sk-bars{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:28px}
-.skb{background:var(--bg1);padding:24px}
-.skb-ttl{font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
-.skb-r{display:flex;align-items:center;margin-bottom:11px}
-.skb-r:last-child{margin-bottom:0}
-.skb-n{font-size:13px;color:var(--g1);flex:1}
-.skb-tr{width:100px;height:2px;background:var(--rule2);border-radius:1px;overflow:hidden;flex-shrink:0}
-.skb-f{height:100%;border-radius:1px;width:0;transition:width 1.4s cubic-bezier(.16,1,.3,1);background:var(--lime)}
+/* skills: the tool mosaic */
+#skills .ic-grid--mosaic { grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: var(--s-7); }
+#skills .ic-cell { grid-template-columns: 32px minmax(0, 1fr); align-items: center; gap: var(--s-3); padding: var(--s-4); }
+#skills .ic-cell img { width: 28px; height: 28px; object-fit: contain; justify-self: center; }
+#skills [data-moment] { margin-top: var(--s-6); color: var(--muted); }
+@media (max-width: 1023px) { #skills .ic-grid--mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 639px) { #skills .ic-grid--mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); } #skills .ic-cell:nth-child(n+13) { display: none; } }
 
-/*  EDUCATION  */
-#education{background:var(--bg)}
-.edu-g{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:48px}
-.edu-c{background:var(--bg1);padding:30px;display:flex;gap:16px;align-items:flex-start;transition:background .2s}
-.edu-c:hover{background:var(--bg2)}
-.edu-logo{width:44px;height:44px;border-radius:10px;object-fit:contain;background:#fff;padding:4px;border:1px solid var(--rule2);flex-shrink:0}
-.edu-deg{font-size:15.5px;font-weight:700;color:var(--w);margin-bottom:3px}
-.edu-school{font-size:13px;color:var(--g1);margin-bottom:3px}
-.edu-dt{font-family:var(--mono);font-size:10px;color:var(--g2)}
-.edu-note{font-size:12px;color:var(--g2);margin-top:9px}
-.cert-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.cert-c{background:var(--bg1);padding:18px;display:flex;gap:11px;align-items:flex-start;transition:background .2s}
-.cert-c:hover{background:var(--bg2)}
-.cert-logo{width:30px;height:30px;object-fit:contain;background:#fff;border-radius:6px;padding:3px;border:1px solid var(--rule2);flex-shrink:0}
-.cert-n{font-size:12px;font-weight:600;color:var(--w);margin-bottom:2px;line-height:1.3}
-.cert-i{font-family:var(--mono);font-size:10px;color:var(--g2);margin-bottom:7px}
-.cert-lk{font-family:var(--mono);font-size:10px;color:var(--lime)}
-.cert-lk:hover{text-decoration:underline}
-
-/*  RESUME — ROLES + SINGLE DOWNLOAD  */
-#resume{background:var(--bg1)}
-
-/* 3-col roles grid */
-.roles-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:1px;background:var(--rule);
-  border:1px solid var(--rule);
-  margin-bottom:32px;
+/* education: certificates as issuer tiles */
+#education .certs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#education .certs .ic-cell { grid-template-columns: 40px minmax(0, 1fr); align-items: center; gap: var(--s-4); padding: var(--s-5) var(--s-4); }
+#education .certs .ic-tile { --tile-bg: #ffffff; background: #ffffff; padding: 4px; }
+#education .certs .ic-tile img { width: 100%; height: 100%; object-fit: contain; }
+#education .certs .ic-cell__meta { color: var(--ink); }
+#education .certs .ic-cell:last-child:nth-child(odd) { grid-column: span 2; }
+#education .certs :is(.ic-cell__name, .ic-cell__meta) { display: block; }
+@media (max-width: 639px) { #education .certs { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 639px) { #experience .roles .rows__value { max-width: none; white-space: nowrap; } }
+@media (max-width: 639px) {
+  #projects .tile__facts { display: none; }
+  #projects .tile__media { aspect-ratio: 16 / 9; }
+  #projects .grid > .tile:nth-child(3) { display: none; }
 }
-.role-card{
-  background:var(--bg);
-  padding:28px 24px;
-  position:relative;
-  transition:background .2s;
-  border-top:2px solid transparent;
+/* the close: a two-word name, so set smaller than the kit's one-word size to stay on the lines */
+.close__word { font-size: clamp(40px, 11.2vw, 160px); }
+@media (max-width: 639px) { .close__word { font-size: 11.5vw; } }
+.hero--triptych .hero__cta .btn { height: var(--btn-h); padding-inline: var(--s-5); font-size: var(--t-body); }
+/* short or mid-size windows: a section keeps at least its screens but grows with its content,
+   so a long list never runs into the next section's heading */
+@media (min-width: 640px) {
+  main > section.section:not(.hero) { height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh); display: flex; flex-direction: column; }
+  main > section.section:not(.hero) > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
+  main > section.section.g2 > .wrap { grid-template-rows: minmax(min-content, 1fr) minmax(min-content, 1fr); }
+  main > section.section.g2 > .wrap > * { min-height: min-content; }
+  main > section.section:not(.hero) > .wrap > .fill { flex: 1 0 auto; min-height: min-content; }
+  #teaching .frame { min-height: 420px; }
+  /* projects: the two rows of tiles and the list flow one after another, no screen-sized halves */
+  main > section.section.g2#projects { --h: 1; }
+  main > section.section.g2#projects > .wrap { display: flex; flex-direction: column; gap: var(--s-8); }
+  main > section.section.g2#projects > .wrap > * { align-self: stretch; flex: none; }
+  #projects .grid { flex: none; }
+  footer.closing { height: auto; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+  footer.closing > .wrap { flex: 1 0 auto; height: auto; grid-template-rows: minmax(min-content, 1fr) auto; }
+  footer.closing .closing__cta { min-height: min-content; }
 }
-.role-card:hover{background:var(--bg2);border-top-color:var(--rule2)}
-.roles-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:1px;
-  background:var(--rule);
-  border:1px solid var(--rule);
-  margin-bottom:32px;
-}
-
-.role-card{
-  background:var(--bg);
-  padding:28px 24px;
-  position:relative;
-  transition:background .2s;
-  border-top:2px solid transparent;
-}
-
-.role-card:hover{
-  background:var(--bg2);
-  border-top-color:var(--rule2);
-}
-
-.role-icon-lbl{
-  font-family:var(--mono);
-  font-size:11px;
-  font-weight:500;
-  color:var(--lime);
-  letter-spacing:.1em;
-  margin-bottom:16px;
-  padding:4px 10px;
-  background:var(--lbg);
-  border:1px solid rgba(198,241,53,.2);
-  border-radius:3px;
-  display:inline-block;
-}
-
-.role-title{
-  font-size:15px;
-  font-weight:700;
-  color:var(--w);
-  margin-bottom:5px;
-  letter-spacing:-.01em;
-}
-
-.role-level{
-  font-family:var(--mono);
-  font-size:10px;
-  color:var(--lime);
-  letter-spacing:.08em;
-  margin-bottom:12px;
-}
-
-.role-desc{
-  font-size:12.5px;
-  color:var(--g1);
-  line-height:1.65;
-}
-.role-icon-lbl{
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  color:var(--lime);letter-spacing:.1em;
-  margin-bottom:16px;
-  padding:4px 10px;
-  background:var(--lbg);border:1px solid rgba(198,241,53,.2);
-  border-radius:3px;display:inline-block;
-}
-.role-title{
-  font-size:15px;font-weight:700;color:var(--w);
-  margin-bottom:5px;letter-spacing:-.01em;
-}
-.role-level{
-  font-family:var(--mono);font-size:10px;color:var(--lime);
-  letter-spacing:.08em;margin-bottom:12px;
-}
-.role-desc{font-size:12.5px;color:var(--g1);line-height:1.65}
-
-.resume-dl-strip{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:28px;
-  flex-wrap:wrap;
-  padding:32px 36px;
-  background:var(--bg);
-  border:1px solid var(--rule2);
-  border-left:3px solid var(--lime);
-}
-
-.rdl-left{
-  flex:1;
-  min-width:280px;
-}
-
-.rdl-label{
-  font-family:var(--mono);
-  font-size:10px;
-  color:var(--lime);
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  margin-bottom:10px;
-}
-
-.rdl-note{
-  font-size:13.5px;
-  color:var(--g1);
-  line-height:1.7;
-  margin-bottom:10px;
-  max-width:640px;
-}
-
-.rdl-meta{
-  font-family:var(--mono);
-  font-size:10px;
-  color:var(--g2);
-  letter-spacing:.04em;
-  line-height:1.6;
-}
-
-.rdl-btns{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  align-items:center;
-}
-
-/*  CONTACT + EMAIL FORM  */
-#contact{background:var(--bg)}
-.con-g{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.con-col{background:var(--bg1);padding:40px}
-.con-desc{font-size:15px;color:var(--g1);line-height:1.75;margin-bottom:32px}
-.c-items{display:flex;flex-direction:column;gap:9px}
-.c-it{
-  display:flex;align-items:center;gap:13px;
-  padding:13px 16px;border:1px solid var(--rule);
-  background:var(--bg2);border-radius:4px;transition:all .18s;
-}
-.c-it:hover{border-color:rgba(198,241,53,.24);background:var(--lbg);transform:translateX(3px)}
-.c-ic{width:36px;height:36px;border-radius:7px;background:var(--lbg);border:1px solid rgba(198,241,53,.18);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
-.c-lb{font-family:var(--mono);font-size:9px;color:var(--g2);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
-.c-vl{font-size:13px;font-weight:500;color:var(--w)}
-
-/* EMAIL FORM — powered by Formspree (free, no backend needed) */
-.form-ttl{font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px}
-.email-form{display:flex;flex-direction:column;gap:12px}
-.ef-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ef-input,.ef-ta{
-  width:100%;font-family:var(--sans);font-size:13px;
-  padding:11px 14px;border-radius:4px;
-  background:var(--bg2);border:1px solid var(--rule2);color:var(--w);
-  transition:border-color .18s;outline:none;resize:none;
-}
-.ef-input:focus,.ef-ta:focus{border-color:rgba(198,241,53,.4)}
-.ef-input::placeholder,.ef-ta::placeholder{color:var(--g2)}
-.ef-ta{height:110px;line-height:1.6}
-.ef-submit{
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  padding:12px 28px;border-radius:4px;letter-spacing:.04em;
-  background:var(--lime);color:var(--bg);
-  transition:all .18s;align-self:flex-start;
-}
-.ef-submit:hover:not(:disabled){background:var(--lime-d);transform:translateY(-1px)}
-.ef-submit:disabled{opacity:.5;cursor:not-allowed}
-.ef-msg{font-family:var(--mono);font-size:11px;margin-top:4px;min-height:16px}
-.ef-ok{color:var(--lime)}.ef-err{color:var(--org)}
-.social-row{display:flex;gap:9px;margin-bottom:24px}
-.soc-btn{
-  flex:1;padding:12px;border:1px solid var(--rule2);border-radius:4px;
-  display:flex;align-items:center;justify-content:center;gap:7px;
-  font-family:var(--mono);font-size:12px;color:var(--g1);transition:all .18s;
-}
-.soc-btn:hover{border-color:rgba(198,241,53,.28);color:var(--lime);background:var(--lbg)}
-.soc-btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}
-.av-block{padding-top:22px;border-top:1px solid var(--rule)}
-.av-pill{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--lime);margin-bottom:7px}
-.av-pill::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--lime);animation:blink 2s infinite}
-.av-note{font-family:var(--mono);font-size:10.5px;color:var(--g2);line-height:1.65}
-
-/*  CREDIT + FOOTER  */
-.credit{
-  background:var(--bg1);border-top:1px solid var(--rule);
-  padding:13px 52px;
-  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
-  font-family:var(--mono);font-size:10px;color:var(--g2);
-}
-.credit a{color:var(--lime)}.credit a:hover{text-decoration:underline}
-footer{
-  background:var(--bg);border-top:1px solid var(--rule);
-  padding:22px 52px;
-  display:flex;align-items:center;justify-content:space-between;
-  font-family:var(--mono);font-size:10px;color:var(--g2);
-  flex-wrap:wrap;gap:10px;
-}
-
-/*  RESPONSIVE  */
-@media(max-width:1024px){
-  :root{--side:0px}
-  .side{display:none}
-  .main,.topbar,.credit,footer{margin-left:0;left:0}
-  .topbar{padding:0 22px}
-  .credit{padding:13px 22px}
-  footer{padding:20px 22px}
-  #hero{padding:100px 22px 60px}
-  .hero-card{display:none}
-  #hero::before,.hero-dotgrid{display:none}
-  .sec{padding:80px 22px 60px}
-  .gn{display:none}
-  .cg2,.cg3{grid-template-columns:1fr}
-  .kpi{grid-template-columns:1fr 1fr}
-  .kpi-c{border-bottom:1px solid var(--rule)}
-  .exp-trig{grid-template-columns:1fr auto}
-  .exp-yr,.exp-bge{display:none}
-  .pc-spotlight{grid-template-columns:1fr}
-  .pcs-img,.pcs-img-ph{min-height:200px}
-  /* auto-fit handles column count naturally — no override needed */
-  .pc.feat{grid-column:span 1}
-  .pg{grid-template-columns:1fr 1fr}
-  .sk-row{grid-template-columns:1fr}
-  .sk-cat{border-right:none;border-bottom:1px solid var(--rule)}
-  .sk-bars{grid-template-columns:1fr}
-  .edu-g{grid-template-columns:1fr}
-  .cert-g{grid-template-columns:1fr 1fr}
-  .roles-grid{grid-template-columns:1fr 1fr}
-  .con-g{grid-template-columns:1fr}
-}
-@media(max-width:600px){
-  .hero-nm{font-size:48px}
-  .pg{grid-template-columns:1fr!important}
-  .pc.feat{grid-column:span 1!important}
-  .kpi{grid-template-columns:1fr}
-  .cert-g,.roles-grid{grid-template-columns:1fr}
-  .hero-stats{flex-direction:column;gap:18px}
-  .hst{border-right:none;border-bottom:1px solid var(--rule);padding:0 0 18px}
-  .hst:last-child{border-bottom:none;padding-bottom:0}
-  .res-box{padding:0}
-  footer{flex-direction:column;text-align:center}
-  .ef-row{grid-template-columns:1fr}
+/* the banner of domains: a wrapped row of words even before (or without) its script */
+#skills [data-moment]:not(.is-live) .mo-mq__track { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-7); margin: 0; padding: 0; list-style: none;
+  font: 500 var(--t-lead)/1.2 var(--font-display); letter-spacing: -0.01em; color: var(--muted); }
+@media (min-width: 640px) and (max-width: 1023px) {
+  #teaching .frame { min-height: 0; height: auto; flex: 0 0 auto; aspect-ratio: 3 / 2; }
 }
 </style>
 </head>
-<body>
-
-<div id="prog"></div>
-
-<!--  SIDEBAR  -->
-<nav class="side">
-  <div class="side-brand">SUYOG MAINALI - AI ENGINEER / DATA ENGINEER</div>
-  <div class="side-dots">
-    <div class="dot on" data-sec="hero" data-lbl="home"></div>
-    <div class="dot" data-sec="experience" data-lbl="experience"></div>
-    <div class="dot" data-sec="projects" data-lbl="projects"></div>
-    <div class="dot" data-sec="skills" data-lbl="skills"></div>
-    <div class="dot" data-sec="education" data-lbl="education"></div>
-    <div class="dot" data-sec="resume" data-lbl="résumé"></div>
-    <div class="dot" data-sec="contact" data-lbl="contact"></div>
+<body class="ic-dark">
+<!-- type: software (an engineer's portfolio: his own tools and UI are the subject)
+     deal: hero triptych, nav nav-mega, close close-word, footer footer-dark, rhythm space, buttons arrow, mark ring, ground none (the lit sky ground washed out the diagram labels on this dark page)
+     palette graphite-safety-orange (a terminal-dark ground with one signal orange, the look of the tools he builds in), type epilogue
+     moments: marquee-row in #skills (the domains he has worked in) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Suyog Mainali</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#work">Work <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Zakipoint Health</p>
+              <a href="#work">Client automation<span>Monday.com boards to Jira</span></a>
+              <a href="#sync">Sync service<span>Tickets, comments and files</span></a>
+              <a href="#experience">Experience<span>Six roles since 2018</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Builds</p>
+              <a href="#projects">Projects<span>Live apps and code</span></a>
+              <a href="#builds">More builds<span>Capstone and research work</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#projects">
+              <div class="panel"><img class="frame__img" src="images/ffiec.png" alt="The FFIEC call report dashboard" loading="lazy"></div>
+              <span class="t-card">FFIEC call report analytics</span>
+              <span class="t-small muted">Bank queries in under 200 ms</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#projects">Projects</a></div>
+      <div class="nav__item"><a class="nav__link" href="#teaching">Teaching</a></div>
+      <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
+      <div class="nav__item"><a class="nav__link" href="#education">Education</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:mainalisuyog0@gmail.com">Email Suyog</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
   </div>
-  <div class="side-soc">
-    <a href="https://www.linkedin.com/in/suyog41/" target="_blank" class="soc-a" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 8.75h4.55V24H.22V8.75zM8.72 8.75h4.36v2.08h.06c.61-1.15 2.11-2.37 4.34-2.37 4.64 0 5.49 3.05 5.49 7.02V24h-4.54v-7.45c0-1.78-.03-4.07-2.49-4.07-2.5 0-2.88 1.95-2.88 3.95V24H8.72V8.75z"/></svg>
-    </a>
-    <a href="https://github.com/suyog12" target="_blank" class="soc-a" aria-label="GitHub">
-      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.417 2.865 8.163 6.83 9.487.5.088.68-.232.68-.518 0-.256-.015-.93-.015-1.85 0-.613.207-1.168.56-1.564-.86-.186-1.764-.428-1.764-.428-1.428-1.353-2.616-1.808-2.616-1.808-1.07-.75-.08-.735-.08-.735.808.056 1.23.834 1.23.834.72 1.233 1.88.875 2.336.666.072-.518.28-.875.508-1.07-1.777-.2-3.644-.888-3.644-3.953 0-.875.31-1.59.818-2.15-.082-.2-.356-1.018.077-2.112 0 0 .668-.215 2.18.82.634-.176 1.308-.264 1.98-.267.672.003 1.346.091 1.98.267 1.512-1.035 2.18-.82 2.18-.82.434 1.094.16 1.912.078 2.112.508.56.818 1.275.818 2.15 0 3.073-1.868 3.753-3.65 3.945.29.25.55.73.55 1.472 0 1.07-.015 1.94-.015 2.213 0 .288.18.608.688.512C19.135 20.177 22 16.432 22 12.017 22 6.484 17.522 2 12 2z"/></svg>
-    </a>
-  </div>
-</nav>
-
-<div class="main">
-<!--  TOPBAR  -->
-<header class="topbar">
-  <nav class="tb-links">
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#resume">Résumé</a>
-  </nav>
-  <a href="#contact" class="tb-cta">Get in touch</a>
 </header>
 
-<!--  HERO  -->
-<section id="hero">
-  <div class="hero-dotgrid"></div>
-  <div class="hero-avail"><span class="avdot"></span>Available - Summer / Fall 2026</div>
-  <h1 class="hero-nm">
-    <span class="solid">Suyog</span>
-    <span class="hollow">Mainali</span>
-  </h1>
-  <div class="hero-title">
-  <strong>Senior AI Engineer / Data Engineer</strong> &nbsp;·&nbsp;
-  7+ years in production AI &amp; data platforms &nbsp;·&nbsp;
-  MSBA '26, William &amp; Mary
-</div>
-
-<p class="hero-desc">
-  I build production AI systems, scalable data platforms, and LLM-powered applications used in real clinical and enterprise environments. My experience spans LangGraph multi-agent systems with RAG, 10TB+ daily data processing, HIPAA-compliant healthcare platforms, and ML models deployed into production workflows.
-</p>
-  <div class="hero-btns">
-  <a href="#projects" class="btn-lime">View Projects</a>
-  <a href="files/Suyog Mainali Resume.pdf" download="Suyog Mainali Resume.pdf" class="btn-ghost">Download Résumé</a>
-  <a href="#contact" class="btn-ghost">Contact</a>
-</div>
-  <div class="hero-stats">
-    <div class="hst"><div class="hst-n"><span class="cnt" data-t="7" data-s="+">0</span></div><div class="hst-l">Years experience</div></div>
-    <div class="hst"><div class="hst-n"><span class="cnt" data-t="10" data-s="TB+">0</span></div><div class="hst-l">Processed daily</div></div>
-    <div class="hst"><div class="hst-n"><span class="cnt" data-t="99.8" data-s="%">0</span></div><div class="hst-l">Pipeline SLA</div></div>
-    <div class="hst"><div class="hst-n"><span class="cnt" data-t="50" data-s="+">0</span></div><div class="hst-l">Client datasets</div></div>
-  </div>
-  <!-- Pipeline card -->
-  <div class="hero-card">
-    <img src="images/Mainali_Suyog_250818006.jpg" alt="Suyog Mainali" class="hc-photo" onerror="this.style.display='none'">
-    <div class="hc-lbl">FFIEC Analytics Platform<span class="hc-live">live</span></div>
-    <div class="pipe-r"><span class="pn pn-s">FFIEC API</span><span class="arr">→</span><span class="pn pn-p">PySpark</span><span class="arr">→</span><span class="pn pn-g">R2</span></div>
-    <div class="pipe-r"><span class="pn pn-p">DuckDB</span><span class="arr">→</span><span class="pn pn-p">FastAPI</span><span class="arr">→</span><span class="pn pn-u">React</span></div>
-    <div class="pipe-r"><span class="pn pn-a">LangGraph</span><span class="arr">→</span><span class="pn pn-a">Gemini</span><span class="arr">→</span><span class="pn pn-u">AI Agent</span></div>
-    <div class="hc-sep"></div>
-    <div class="hc-ms">
-      <div class="hcm"><span class="hcm-v">&lt;200ms</span><span class="hcm-k">latency</span></div>
-      <div class="hcm"><span class="hcm-v">8 qtrs</span><span class="hcm-k">coverage</span></div>
-      <div class="hcm"><span class="hcm-v">97%↓</span><span class="hcm-k">vs baseline</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- MARQUEE -->
-<div class="mq"><div class="mq-inner">
-  <span class="mq-it"><span class="mdot"></span>10TB+ Daily</span>
-  <span class="mq-it"><span class="mdot"></span>99.8% SLA</span>
-  <span class="mq-it"><span class="mdot"></span>LangGraph Multi-Agent</span>
-  <span class="mq-it"><span class="mdot"></span>RAG Pipelines</span>
-  <span class="mq-it"><span class="mdot"></span>FFIEC Production</span>
-  <span class="mq-it"><span class="mdot"></span>LLM Evaluation</span>
-  <span class="mq-it"><span class="mdot"></span>60% Failures Reduced</span>
-  <span class="mq-it"><span class="mdot"></span>5M+ Patient Records</span>
-  <span class="mq-it"><span class="mdot"></span>HIPAA Compliant</span>
-  <span class="mq-it"><span class="mdot"></span>Service by SSRM</span>
-  <span class="mq-it"><span class="mdot"></span>MSBA 2026</span>
-  <!-- dup -->
-  <span class="mq-it"><span class="mdot"></span>10TB+ Daily</span>
-  <span class="mq-it"><span class="mdot"></span>99.8% SLA</span>
-  <span class="mq-it"><span class="mdot"></span>LangGraph Multi-Agent</span>
-  <span class="mq-it"><span class="mdot"></span>RAG Pipelines</span>
-  <span class="mq-it"><span class="mdot"></span>FFIEC Production</span>
-  <span class="mq-it"><span class="mdot"></span>LLM Evaluation</span>
-  <span class="mq-it"><span class="mdot"></span>60% Failures Reduced</span>
-  <span class="mq-it"><span class="mdot"></span>5M+ Patient Records</span>
-  <span class="mq-it"><span class="mdot"></span>HIPAA Compliant</span>
-  <span class="mq-it"><span class="mdot"></span>Service by SSRM</span>
-  <span class="mq-it"><span class="mdot"></span>MSBA 2026</span>
-</div></div>
-
-<!--  EXPERIENCE  -->
-<section id="experience" class="sec">
-  <div class="gn">02</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">02 <span>- experience</span></div>
-    <h2 class="sec-h">Production Systems<br><span class="dim">I've built</span></h2>
-  </div>
-  <div class="exp-list rev">
-    <!-- W&M -->
-    <div class="exp-row">
-      <div class="exp-trig">
-        <div class="exp-yr">Aug 2025 - May 2026</div>
-        <div class="exp-cw">
-          <img src="images/william_and_mary.png" alt="W&M" class="exp-logo">
-          <div><div class="exp-co">William &amp; Mary</div><div class="exp-role">MS Business Analytics + Graduate Research Assistant</div></div>
-        </div>
-        <span class="exp-bge eg-lime">Graduated</span>
-        <div class="exp-chev">▾</div>
+<main id="top">
+  <section class="hero hero--triptych" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="span-3">
+        <h1 id="hero-h">Integration and data engineer</h1>
+        <p class="hero__lead">Suyog Mainali automates client implementation at Zakipoint Health and teaches data at Ace, part-time, in Kathmandu.</p>
       </div>
-      <div class="exp-body">
-        <div class="exp-cnt">
-          <div class="exp-rule"></div>
-          <p class="exp-intro">Completed an MS in Business Analytics at the Mason School of Business with a graduate assistantship spanning two faculty research projects. Coursework covered statistical modeling, machine learning, big data systems, optimization, and AI applications. The assistantship ran for the full academic year and is now complete.</p>
-          <ul class="exp-ul">
-            <li class="exp-li" style="padding-left:0;margin-bottom:6px"><span style="font-family:var(--mono);font-size:9px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase">GA - Prof. <a href="https://www.linkedin.com/in/rachel-chung-5745512/" target="_blank" rel="noopener" style="color:var(--lime)">Rachel Chung</a></span></li>
-            <li class="exp-li">Wrote, debugged, and corrected Python code across multiple chapters of an AI textbook that has since been published. Generated charts, graphs, and data visualizations using Python for use in the book. Reviewed and validated data-processing examples to make sure every code sample ran correctly for students.</li>
-            <li class="exp-li">Built the <strong>DEI Downloader</strong> web application under Prof. Chung's research direction: a FastAPI and React tool that pulls the free public indicators behind the Tufts Digital Evolution Index 2025 from World Bank, IMF, and OWID APIs for 125 economies and bundles them into a single xlsx download. Deployed and live at <a href="https://dei-downloader-web.onrender.com/" target="_blank" rel="noopener" style="color:var(--lime)">dei-downloader-web.onrender.com</a>.</li>
-            <li class="exp-li" style="padding-left:0;margin-top:14px;margin-bottom:6px"><span style="font-family:var(--mono);font-size:9px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase">GA - Prof. <a href="https://www.linkedin.com/in/seth-li/" target="_blank" rel="noopener" style="color:var(--lime)">Seth Li</a></span></li>
-            <li class="exp-li">Graded assignments and reviewed student papers for Prof. Li's Predictive Analytics course, which was taught in R. Gave feedback on model selection, statistical reasoning, and code correctness.</li>
-            <li class="exp-li">Built the <strong>Amazon Reviews ETL Pipeline</strong> for Prof. Li's research on consumer buying patterns. The system collects Amazon product metadata and customer reviews via SerpAPI, stores them in PostgreSQL on Aiven Cloud, and exposes a Flask REST API with a web dashboard for managing URLs, tracking extraction progress, and exporting filtered review datasets as CSV. Includes incremental processing logic so already-scraped ASINs are not re-fetched.</li>
-            <li class="exp-li" style="padding-left:0;margin-top:14px;margin-bottom:6px"><span style="font-family:var(--mono);font-size:9px;color:var(--lime);letter-spacing:.12em;text-transform:uppercase">Course Projects</span></li>
-            <li class="exp-li"><strong>FFIEC Call Report Analytics Platform</strong> (Big Data and AI) - PySpark ingestion to Cloudflare R2, DuckDB httpfs at sub-200ms, FastAPI backend, React/Vite with UBPR formula builder and multi-bank comparison. Three-agent LangChain/LangGraph + Gemini system for natural-language regulatory analysis.</li>
-            <li class="exp-li"><strong>Lackey Free Clinic Patient Churn Prediction</strong> (Machine Learning) - End-to-end ML pipeline on HIPAA-restricted clinical data. ICD-9 to ICD-10 mapping under 2% unknown, Charlson and Elixhauser comorbidity scoring, and seven-model comparison via R caret with specialty-specific OB/GYN submodels and a 365-day lookahead window.</li>
-            <li class="exp-li"><strong>$100 Question Stock Dashboard</strong> (Computing through Business Analytics) - Multi-page Plotly Dash app with normalized growth curves, candlestick views with 20/50-day MAs, rolling volatility, and Alpha Vantage API integration.</li>
+      <div class="ly-collage span-6 start-4" role="img" aria-label="A Monday.com plan board beside the Jira epic it opened, a class slide from Understanding Data, and screenshots of the FFIEC and Siftline apps">
+        <div class="ly-collage__set is-on">
+          <div class="ly-piece pc" style="left: 4%; top: 6%; width: 54%">
+            <div class="pc__head"><img src="assets/icons/monday.svg" alt="">Plan changes</div>
+            <div class="pc__row"><span>Dental rider</span><span class="pc__chip pc__chip--go">Approved</span></div>
+            <div class="pc__row"><span>Rx tier change</span><span class="pc__chip pc__chip--run">Syncing</span></div>
+            <div class="pc__row"><span>Vision add-on</span><span class="pc__chip">Drafting</span></div>
+            <div class="pc__row"><span>Copay update</span><span class="pc__chip pc__chip--go">Approved</span></div>
+          </div>
+          <div class="ly-piece pc" style="left: 44%; top: 46%; width: 52%; height: 50%">
+            <div class="pc__head"><img src="assets/icons/jira.svg" alt=""><span class="pc__kind">EPIC</span></div>
+            <div class="pc__title">Dental rider rollout</div>
+            <div class="pc__row"><span class="pc__muted">Status</span><span>In progress</span></div>
+            <div class="pc__row"><span class="pc__muted">Comments</span><span>Synced both ways</span></div>
+          </div>
+          <div class="ly-piece pc" style="left: 8%; top: 62%; width: 32%">
+            <span class="pc__muted">10-row import</span>
+            <span class="pc__big">22 calls</span>
+            <span class="pc__muted">was 213</span>
+          </div>
+        </div>
+        <div class="ly-collage__set" aria-hidden="true">
+          <div class="ly-piece" style="left: 4%; top: 6%; width: 42%; height: 66%"><img src="images/suyog-portrait.jpg" alt="" style="object-position: 50% 20%"></div>
+          <div class="ly-piece pc pc--slide" style="left: 50%; top: 10%; width: 46%">
+            <span class="pc__muted">Understanding Data</span>
+            <span class="pc__title">Data versus theory</span>
+            <span class="pc__muted">Seminar, week 6</span>
+          </div>
+          <div class="ly-piece pc" style="left: 30%; top: 60%; width: 66%; height: 36%">
+            <div class="pc__head">Business Data Playbook</div>
+            <span class="pc__muted">Each student picks a business and adds a chapter a week.</span>
+            <div class="pc__row"><span>Next.js on Cloudflare</span><span class="pc__chip">Neon</span></div>
+          </div>
+        </div>
+        <div class="ly-collage__set" aria-hidden="true">
+          <div class="ly-piece" style="left: 4%; top: 6%; width: 62%; height: 42%"><img src="images/ffiec.png" alt="" style="object-position: 50% 0"></div>
+          <div class="ly-piece pc" style="left: 70%; top: 10%; width: 26%">
+            <span class="pc__muted">Bank queries</span>
+            <span class="pc__big">200 ms</span>
+          </div>
+          <div class="ly-piece" style="left: 30%; top: 54%; width: 66%; height: 42%"><img src="images/siftline-thumb.png" alt="" style="object-position: 50% 0"></div>
+        </div>
+      </div>
+      <div class="span-3 start-10 hero__cta"><a class="btn btn--primary" href="mailto:mainalisuyog0@gmail.com">Email Suyog<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+    </div></div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="grid">
+        <h2 class="span-5" id="work-h">Client automation at Zakipoint Health</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>I join client calls, find the steps that slow an implementation or its upkeep, and automate them. Managers stay in Monday.com; engineering gets the work in Jira.</p>
+          <a class="link" href="experience.html#zakipoint">Read the full role</a>
+        </div>
+      </div>
+      <div class="ui app fill" role="img" aria-label="A Monday.com board of client plan changes beside a dry run of the client setup tool" data-ui-pause-host>
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win" data-ui="window" data-open="Drafting" data-work="Syncing" data-done="In Jira">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb"><img src="assets/icons/monday.svg" alt="">Implementation <i>/</i> <b>Plan changes</b></span>
+              <span class="ui-spacer"></span>
+            </div>
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Open<em>10</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Waiting<em>3</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Done</span>
+                <span class="ui-win__label">Boards</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Onboarding</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Upkeep</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Board</span><span>Item</span><span>Status</span><span>Age</span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">ON</span><span class="ui-win__who">Onboarding</span><span class="ui-win__sub">Dental rider, 14 plans</span><span class="ui-win__st" data-st>Drafting</span><span class="ui-win__age">2m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">UP</span><span class="ui-win__who">Upkeep</span><span class="ui-win__sub">Rx tier change</span><span class="ui-win__st" data-st>Drafting</span><span class="ui-win__age">9m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">ON</span><span class="ui-win__who">Onboarding</span><span class="ui-win__sub">Vision add-on</span><span class="ui-win__st" data-st>Drafting</span><span class="ui-win__age">14m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">DC</span><span class="ui-win__who">Documents</span><span class="ui-win__sub">Eligibility files to S3</span><span class="ui-win__st is-you" data-st>Syncing</span><span class="ui-win__age">20m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">UP</span><span class="ui-win__who">Upkeep</span><span class="ui-win__sub">Copay update</span><span class="ui-win__st is-done" data-st>In Jira</span><span class="ui-win__age">31m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">MG</span><span class="ui-win__who">Migration</span><span class="ui-win__sub">Board aligned to template</span><span class="ui-win__st is-done" data-st>In Jira</span><span class="ui-win__age">1h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">ON</span><span class="ui-win__who">Onboarding</span><span class="ui-win__sub">Wellness benefit</span><span class="ui-win__st is-done" data-st>In Jira</span><span class="ui-win__age">2h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">UP</span><span class="ui-win__who">Upkeep</span><span class="ui-win__sub">Deductible change</span><span class="ui-win__st is-done" data-st>In Jira</span><span class="ui-win__age">3h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">CL</span><span class="ui-win__who">Clean-up</span><span class="ui-win__sub">Duplicate tickets merged</span><span class="ui-win__st is-done" data-st>In Jira</span><span class="ui-win__age">5h</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open" data-ui-loop>
+          <div class="ui ui-panel ui-term" data-ui="terminal-run">
+            <div class="ui-term__head">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-term__title">zakipoint/sync</span>
+              <span class="ui-meta">bash</span>
+              <span class="ui-spacer"></span>
+              <span class="ui-chip ui-chip--plain ui-term__branch"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="3.5" r="1.5"/><circle cx="5" cy="12.5" r="1.5"/><circle cx="11" cy="5.5" r="1.5"/><path d="M5 5v6M11 7c0 2.6-6 1.8-6 4"/></svg>main</span>
+            </div>
+            <div class="ui-term__screen" data-term-screen>
+              <div class="ui-term__track" data-term-track>
+                <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/<span class="ui-term__up">zakipoint/</span>sync</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>python setup_client.py check --dry-run</span></div>
+                <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>5 of 5 checks</span></div>
+                <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">boards match master template</span><span class="ui-term__n">4 boards</span><span class="ui-term__t">1.1s</span></div>
+                <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">jira project linked</span><span class="ui-term__n">3 work types</span><span class="ui-term__t">640ms</span></div>
+                <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">users matched by email</span><span class="ui-term__n">all matched</span><span class="ui-term__t">420ms</span></div>
+                <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">duplicate guard</span><span class="ui-term__n">none found</span><span class="ui-term__t">880ms</span></div>
+                <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">daily API budget</span><span class="ui-term__n">within limit</span><span class="ui-term__t">90ms</span></div>
+                <div class="ui-term__ln ui-term__gap" data-term-out aria-hidden="true"></div>
+                <div class="ui-term__ln ui-term__sum" data-term-out><span class="ui-term__key">Checks</span><span class="ui-term__val">5 passed</span><span class="ui-term__dim">(5)</span></div>
+                <div class="ui-term__ln ui-term__sum" data-term-out><span class="ui-term__key">Writes</span><span class="ui-term__val">none</span><span class="ui-term__dim">(dry run)</span></div>
+                <div class="ui-term__ln ui-term__done" data-term-out data-term-done><span class="ui-term__ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.3 2.4 2.4 4.6-5"/></svg></span><b>Ready to migrate</b><span class="ui-term__dim">in 3.13s</span></div>
+                <div class="ui-term__ln ui-term__cmd" data-term-next><span class="ui-term__cwd">~/<span class="ui-term__up">zakipoint/</span>sync</span><span class="ui-term__sig">$</span><span class="ui-term__typed"></span><i class="ui-term__caret" aria-hidden="true"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sync" aria-labelledby="sync-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sync-h">The Monday.com to Jira sync. <span class="muted">One approval now opens the ticket.</span></h2>
+      </div>
+      <div class="grid grid--top">
+        <ul class="rows span-5">
+          <li><span class="rows__name">Monday API calls for a 10-row import</span><span class="rows__value">213 to 22</span></li>
+          <li><span class="rows__name">Unit tests behind each release</span><span class="rows__value">650+</span></li>
+          <li><span class="rows__name">Tagged releases with notes</span><span class="rows__value">25+</span></li>
+          <li><span class="rows__name">Duplicate tickets cleared from live data</span><span class="rows__value">136</span></li>
+        </ul>
+        <div class="card card--open span-6 start-7">
+          <div class="panel panel--top"><div class="dg" data-diagram='{"layout":"lanes","alt":"An approved plan on the Monday.com board goes to the sync service, which opens the Jira epic, mirrors comments both ways and files the documents in S3.","input":{"label":"Monday.com","icon":"monday","sub":"Plan approved"},"core":{"label":"Sync service","icon":"python"},"lanes":[{"label":"Epic opened","icon":"jira","done":true,"sub":"One per plan"},{"label":"Comments mirrored","icon":"jira","done":true,"sub":"Both ways"},{"label":"Files stored","icon":"aws-s3","done":true,"sub":"Client folder"}]}'></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" style="--hm: 2" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="exp-h">Six roles since 2018. <span class="muted">Healthcare data, integrations, AI and teaching.</span></h2></div>
+        <a class="link" href="experience.html">Read every role in full</a>
+      </div>
+      <div class="grid grid--top fill">
+        <ul class="rows roles span-6">
+          <li><span class="rows__name">Automation Engineer, Integrations</span><span class="roles__org">Zakipoint Health, full-time</span><span class="rows__value">Oct 2026 to now</span></li>
+          <li><span class="rows__name">Lecturer</span><span class="roles__org">Ace International Business School, part-time</span><span class="rows__value">Nov 2026 to now</span></li>
+          <li><span class="rows__name">Graduate Teaching and Research Assistant</span><span class="roles__org">William &amp; Mary, Mason School of Business</span><span class="rows__value">Aug 2025 to May 2026</span></li>
+          <li><span class="rows__name">Senior AI Engineer and Data Engineer</span><span class="roles__org">Zakipoint Health</span><span class="rows__value">Jul 2020 to Jul 2025</span></li>
+          <li><span class="rows__name">Senior Database Administrator</span><span class="roles__org">Technimus, part-time</span><span class="rows__value">Apr 2024 to Jul 2025</span></li>
+          <li><span class="rows__name">Data Engineer</span><span class="roles__org">Om Hospital &amp; Research Centre</span><span class="rows__value">Apr 2018 to Jul 2020</span></li>
+        </ul>
+        <div class="card card--open span-6 start-7">
+          <div class="panel panel--top"><div class="dg" data-diagram><script type="application/json">{"layout":"timeline","alt":"Suyog's path: Om Hospital in 2018, Zakipoint Health in 2020, Technimus in 2024, William and Mary in 2025, then Zakipoint integrations and Ace in 2026.","steps":[{"label":"Om Hospital","sub":"2018","icon":"ui:hospital"},{"label":"Zakipoint Health","sub":"2020","icon":"ui:database"},{"label":"Technimus","sub":"2024","icon":"ui:server"},{"label":"William & Mary","sub":"2025","icon":"ui:graduation-cap"},{"label":"Zakipoint and Ace","sub":"2026","icon":"ui:workflow"}]}</script></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="projects" aria-labelledby="proj-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head"><h2 id="proj-h">Projects with live apps and code</h2></div>
+        <div class="grid">
+          <a class="tile span-4" href="https://ffiec-call-report-builder.vercel.app/" target="_blank" rel="noopener"><div class="tile__media"><img src="images/ffiec.png" alt="The FFIEC call report dashboard with a bank comparison" loading="lazy"></div><div class="tile__head"><h3>Queries bank call reports</h3><span class="tile__price">Live</span></div><p class="tile__facts">FFIEC analytics: under 200 ms a query</p></a>
+          <a class="tile span-4" href="https://shiftline.streamlit.app/" target="_blank" rel="noopener"><div class="tile__media"><img src="images/siftline-thumb.png" alt="Siftline answering a question about an uploaded document" loading="lazy"></div><div class="tile__head"><h3>Answers questions from documents</h3><span class="tile__price">Live</span></div><p class="tile__facts">Siftline: answers only from your file</p></a>
+          <a class="tile span-4" href="https://final-group-project-dash-app-team-9.onrender.com" target="_blank" rel="noopener"><div class="tile__media"><img src="images/100-question-thumb.png" alt="The $100 Question stock growth dashboard" loading="lazy"></div><div class="tile__head"><h3>Charts the growth of $100</h3><span class="tile__price">Live</span></div><p class="tile__facts">$100 Question: candlesticks and volatility</p></a>
+        </div>
+      </div>
+      <div class="stack-5">
+        <div class="grid">
+        <a class="tile span-4" href="https://github.com/suyog12/amazon_reviews_etl_pipeline_using_serpapi" target="_blank" rel="noopener"><div class="tile__media"><img src="images/amazon-reviews-serpapi-thumb.png" alt="The Amazon reviews pipeline dashboard" loading="lazy"></div><div class="tile__head"><h3>Collects Amazon reviews</h3><span class="tile__price">Code</span></div><p class="tile__facts">Built for research at William &amp; Mary</p></a>
+        <a class="tile span-4" href="https://hybridencryption.streamlit.app/" target="_blank" rel="noopener"><div class="tile__media"><img src="images/hybrid-encryption.png" alt="The hybrid encryption demo with its JSON output" loading="lazy"></div><div class="tile__head"><h3>Encrypts text with AES and RSA</h3><span class="tile__price">Live</span></div><p class="tile__facts">AES-256-GCM with an RSA-wrapped key</p></a>
+        <a class="tile span-4" href="https://github.com/suyog12/CBTA-Fred-Dashboard-Team-9" target="_blank" rel="noopener"><div class="tile__media"><img src="images/mini_finance_dashboard.png" alt="Inflation against the federal funds rate" loading="lazy"></div><div class="tile__head"><h3>Plots inflation against rates</h3><span class="tile__price">Code</span></div><p class="tile__facts">FRED data: inflation and the Fed rate</p></a>
+        </div>
+        <ul class="rows builds" id="builds">
+          <li><a class="rows__name" href="https://github.com/suyog12/capstone" target="_blank" rel="noopener">Enterprise analytics and ML platform</a><p>110.4M transactions, a 91.9% recommendation hit rate</p><span class="rows__value">Code</span></li>
+          <li><span class="rows__name">Patient churn for Lackey Free Clinic</span><p>HIPAA data, seven models compared in R</p><span class="rows__value">Private</span></li>
+          <li><span class="rows__name">Service by SSRM</span><p>Three LangGraph agents for service businesses</p><span class="rows__value">Building</span></li>
+          <li><a class="rows__name" href="https://dei-downloader-web.onrender.com/" target="_blank" rel="noopener">DEI Downloader</a><p>Indicators for 125 economies in one spreadsheet</p><span class="rows__value">Live</span></li>
+          <li><a class="rows__name" href="https://github.com/iipacii/Smart-Traffic-Light" target="_blank" rel="noopener">Smart traffic light</a><p>OpenCV counts cars to set green time</p><span class="rows__value">Code</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="teaching" style="--hm: 2" aria-labelledby="teach-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6 stack-6">
+          <div class="section-head"><h2 id="teach-h">Teaching data at Ace, part-time</h2><p>Understanding Data is a Glasgow Caledonian University module. I teach it three classes a week and built its decks as code.</p></div>
+          <ul class="rows">
+            <li><span class="rows__name">Ace International Business School</span><p class="muted">Lectures, seminars and the Business Data Playbook site</p></li>
+            <li><span class="rows__name">William &amp; Mary</span><p class="muted">Labs and office hours; code for <em>AI for Business</em></p></li>
+            <li><span class="rows__name">Zakipoint Health</span><p class="muted">Mentored 8 engineers, 3 promoted to senior</p></li>
           </ul>
-          <div class="exp-tags"><span class="etag">Python</span><span class="etag">R / caret</span><span class="etag">PySpark</span><span class="etag">DuckDB</span><span class="etag">FastAPI</span><span class="etag">React / TypeScript</span><span class="etag">LangChain</span><span class="etag">LangGraph</span><span class="etag">Flask</span><span class="etag">PostgreSQL</span><span class="etag">SerpAPI</span><span class="etag">Plotly Dash</span><span class="etag">Gemini</span><span class="etag">Cloudflare R2</span><span class="etag">openpyxl</span></div>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="images/suyog-portrait.jpg" alt="Portrait of Suyog Mainali" loading="lazy" style="object-position: 50% 22%">
         </div>
       </div>
     </div>
-<!-- Zakipoint -->
-<div class="exp-row">
-  <div class="exp-trig">
-    <div class="exp-yr">Jul 2020 - Jul 2025</div>
-    <div class="exp-cw">
-      <img src="images/zakipointhealth_logo.jpeg" alt="Zakipoint" class="exp-logo">
-      <div><div class="exp-co">Zakipoint Health</div><div class="exp-role">Senior AI Engineer / Data Engineer</div></div>
-    </div>
-    <span class="exp-bge eg-teal">5 years</span>
-    <div class="exp-chev">▾</div>
-  </div>
-  <div class="exp-body">
-    <div class="exp-cnt">
-      <div class="exp-rule"></div>
-      <p class="exp-intro">Healthcare SaaS platform serving 50+ self-insured employers and health plans across the U.S. - cost transparency, utilization analytics, care management, and AI-powered clinical decision support on cloud-native infrastructure. Responsible for the full data and AI layer: ingestion through LLM-powered applications, across claims, eligibility, provider, and EHR datasets, under HIPAA and SOC 2 compliance.</p>
-      <ul class="exp-ul">
-        <li class="exp-li">Built and operated <strong>production LLM-powered applications</strong>: LangGraph multi-agent system (master orchestrator, ReAct sub-agents, tool calling, conversational memory, hybrid intent routing); RAG pipelines (chunking, embedding selection, metadata filters, reranking) over clinical health datasets; LLM evaluation frameworks measuring answer correctness, hallucination rate, and latency - with full post-deployment monitoring, drift detection, and incident response.</li>
-        <li class="exp-li">Designed and owned the <strong>canonical data architecture</strong> across claims, eligibility, and provider datasets - scalable data models and SLA-governed ETL/ELT pipelines processing <strong>10TB+ daily</strong> with <strong>99.8% uptime</strong> across 200+ Airflow DAGs; Kafka streaming for real-time clinical data ingestion (HL7 v2, FHIR R4).</li>
-        <li class="exp-li">Re-architected distributed <strong>PySpark and SQL ETL pipelines on AWS Glue and EMR</strong> with automated validation and observability - reduced pipeline failures by <strong>60%+</strong> through partition tuning, broadcast joins, shuffle reduction, and predicate pushdown optimization.</li>
-        <li class="exp-li">Built <strong>member risk propensity and patient churn prediction models</strong> across 5M+ longitudinal records using 7 ML algorithms (logistic regression, random forest, XGBoost, gradient boosting, SVM, MLP, naïve Bayes); ICD-10 mapping at under 2% unknown rate; Charlson/Elixhauser comorbidity scoring; deployed into clinical decision support workflows for 50+ health plan clients.</li>
-        <li class="exp-li">Built <strong>250+ production APIs and microservices</strong> (150+ Python/FastAPI, 100+ Java/Spring Boot) with SSE streaming, JWT auth, AES+RSA encryption, rate limiting, and observability dashboards tracking latency, cost, and accuracy; hybrid semantic search (Amazon Titan V2, pgvector, cosine similarity) at sub-200ms.</li>
-        <li class="exp-li">Designed <strong>dimensional models</strong> (star schema, SCD1/2) with curated data marts that cut reporting latency from two days to under ten minutes; built Power BI and Tableau dashboards for 20+ clients; standardized 15+ core KPIs; mentored <strong>8 engineers</strong>, promoted <strong>3 to senior</strong>.</li>
-      </ul>
-      <div class="exp-tags"><span class="etag">LangGraph</span><span class="etag">LangChain</span><span class="etag">RAG</span><span class="etag">pgvector</span><span class="etag">PyTorch</span><span class="etag">PySpark</span><span class="etag">AWS Glue / EMR</span><span class="etag">Kafka</span><span class="etag">Airflow</span><span class="etag">dbt</span><span class="etag">Snowflake</span><span class="etag">FastAPI</span><span class="etag">Java / Spring Boot</span><span class="etag">Docker</span><span class="etag">Kubernetes</span><span class="etag">HIPAA</span></div>
-    </div>
-  </div>
-</div>
-    <!-- Technimus -->
-<div class="exp-row">
-  <div class="exp-trig">
-    <div class="exp-yr">Apr 2024 - Jul 2025</div>
-    <div class="exp-cw">
-      <img src="images/technimus_logo.png" alt="Technimus" class="exp-logo" onerror="this.style.background='var(--bg3)'">
-      <div><div class="exp-co">Technimus</div><div class="exp-role">Senior Database Administrator (Part-time)</div></div>
-    </div>
-    <span class="exp-bge eg-gray">1 year</span>
-    <div class="exp-chev">▾</div>
-  </div>
-  <div class="exp-body">
-    <div class="exp-cnt">
-      <div class="exp-rule"></div>
-      <p class="exp-intro">SaaS technology company based in Kathmandu, Nepal. Part-time database administration and data engineering role alongside Zakipoint, focused on multi-tenant cloud database management and data pipeline development.</p>
-      <ul class="exp-ul">
-        <li class="exp-li">Managed and optimized <strong>PostgreSQL databases on Aiven Cloud</strong> for multi-tenant SaaS environments; implemented connection pooling, query optimization, index tuning, and vacuuming strategies for production reliability.</li>
-        <li class="exp-li">Built <strong>ETL pipelines and automated data quality frameworks</strong> including schema enforcement, anomaly detection, and multi-rule reconciliation workflows; implemented AES+RSA application-layer encryption and RBAC for sensitive data protection.</li>
-        <li class="exp-li">Developed <strong>monitoring, alerting, and observability</strong> for database health, query performance, and pipeline SLA compliance; produced runbooks and operational documentation for incident triage and on-call support.</li>
-      </ul>
-      <div class="exp-tags"><span class="etag">PostgreSQL</span><span class="etag">Aiven Cloud</span><span class="etag">Python</span><span class="etag">ETL Pipelines</span><span class="etag">Data Quality</span><span class="etag">AES+RSA Encryption</span><span class="etag">RBAC</span><span class="etag">SQL</span></div>
-    </div>
-  </div>
-</div>
-    <!-- Om Hospital -->
-<div class="exp-row">
-  <div class="exp-trig">
-    <div class="exp-yr">Apr 2018 - Jul 2020</div>
-    <div class="exp-cw">
-      <img src="images/om_hospital_logo.jpg" alt="Om Hospital" class="exp-logo">
-      <div><div class="exp-co">Om Hospital &amp; Research Centre</div><div class="exp-role">Data Engineer</div></div>
-    </div>
-    <span class="exp-bge eg-gray">2 years</span>
-    <div class="exp-chev">▾</div>
-  </div>
-  <div class="exp-body">
-    <div class="exp-cnt">
-      <div class="exp-rule"></div>
-      <p class="exp-intro">Built the organization's first data infrastructure from the ground up - a 250,000-visit-per-year hospital with no centralized data layer, no digital records, and no analytics capability when I joined. Also managed pharmacy and hospital supply chain operations, applying inventory management concepts to reduce stockouts and improve procurement efficiency.</p>
-      <ul class="exp-ul">
-        <li class="exp-li">Designed and built the hospital's <strong>first centralized data warehouse on GCP</strong> (BigQuery, Cloud SQL, GCS) from scratch - integrating clinical events, lab results, billing, pharmacy, and operational workflows into a single queryable system.</li>
-        <li class="exp-li">Led migration from paper records and legacy systems to <strong>DHIS2</strong>, digitizing three years of historical patient data and cutting manual reporting effort by <strong>70%</strong>; implemented data validation frameworks and program validation procedures.</li>
-        <li class="exp-li">Built <strong>Python and SQL ETL pipelines</strong> transforming raw clinical data into analytics-ready datasets; delivered 8 Tableau and Power BI dashboards for patient flow, diagnosis trends, outbreak monitoring, and resource planning - improved reporting accuracy by <strong>30%</strong>.</li>
-        <li class="exp-li">Applied <strong>supply chain and inventory management</strong> to pharmacy operations: analyzed demand patterns and consumption data to support <strong>min/max inventory level setting</strong>, reorder point calculation, and stockout reduction; documented procurement workflows and supplier order cycles; built tracking tools for stock levels and order fulfillment rates.</li>
-        <li class="exp-li">Implemented a <strong>digital visit recording and telemedicine system</strong> in Python supporting 10,000+ patients per month, enabling longitudinal patient histories across departments for the first time.</li>
-      </ul>
-      <div class="exp-tags"><span class="etag">Python</span><span class="etag">SQL</span><span class="etag">GCP BigQuery</span><span class="etag">DHIS2</span><span class="etag">Tableau</span><span class="etag">Power BI</span><span class="etag">PostgreSQL</span><span class="etag">Supply Chain Analytics</span><span class="etag">Inventory Management</span><span class="etag">ETL Pipelines</span></div>
-    </div>
-  </div>
-</div>
-</div>
-</section>
+  </section>
 
-<!--  PROJECTS  -->
-<section id="projects" class="sec">
-  <div class="gn">03</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">03 <span>- projects</span></div>
-    <h2 class="sec-h">Featured Builds</h2>
-
-    <!-- PROJECT SELECTOR GRID -->
-    <div class="proj-sel-grid rev" id="proj-sel-grid">
-
-      <div class="proj-sel-card active" data-proj="ffiec">
-        <div class="proj-sel-badge">Live</div>
-        <div class="proj-sel-cat">Data Engineering + AI</div>
-        <div class="proj-sel-name">FFIEC Bank Analytics</div>
-        <div class="proj-sel-tags"><span>PySpark</span><span>DuckDB</span><span>LangGraph</span><span>FastAPI</span></div>
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="skills-h">Tools in daily use. <span class="muted">From queues and APIs to models and dashboards.</span></h2></div>
+      <div class="ic-grid ic-grid--mosaic">
+        <div class="ic-cell"><img src="assets/icons/python.svg" alt=""><span class="ic-cell__name">Python</span></div>
+        <div class="ic-cell"><img src="assets/icons/fastapi.svg" alt=""><span class="ic-cell__name">FastAPI</span></div>
+        <div class="ic-cell"><img src="assets/icons/redis.svg" alt=""><span class="ic-cell__name">Redis</span></div>
+        <div class="ic-cell"><img src="assets/icons/monday.svg" alt=""><span class="ic-cell__name">Monday.com</span></div>
+        <div class="ic-cell"><img src="assets/icons/jira.svg" alt=""><span class="ic-cell__name">Jira</span></div>
+        <div class="ic-cell"><img src="assets/icons/aws-s3.svg" alt=""><span class="ic-cell__name">AWS</span></div>
+        <div class="ic-cell"><img src="assets/icons/postgres.svg" alt=""><span class="ic-cell__name">PostgreSQL</span></div>
+        <div class="ic-cell"><img src="assets/icons/duckdb.svg" alt=""><span class="ic-cell__name">DuckDB</span></div>
+        <div class="ic-cell"><img src="assets/icons/apache-spark.svg" alt=""><span class="ic-cell__name">Spark</span></div>
+        <div class="ic-cell"><img src="assets/icons/airflow.svg" alt=""><span class="ic-cell__name">Airflow</span></div>
+        <div class="ic-cell"><img src="assets/icons/kafka.svg" alt="" class="ic-ink"><span class="ic-cell__name">Kafka</span></div>
+        <div class="ic-cell"><img src="assets/icons/snowflake.svg" alt=""><span class="ic-cell__name">Snowflake</span></div>
+        <div class="ic-cell"><img src="assets/icons/langchain.svg" alt="" class="ic-ink"><span class="ic-cell__name">LangGraph</span></div>
+        <div class="ic-cell"><img src="assets/icons/react.svg" alt=""><span class="ic-cell__name">React</span></div>
+        <div class="ic-cell"><img src="assets/icons/nextjs.svg" alt=""><span class="ic-cell__name">Next.js</span></div>
+        <div class="ic-cell"><img src="assets/icons/neon.svg" alt=""><span class="ic-cell__name">Neon</span></div>
+        <div class="ic-cell"><img src="assets/icons/github-actions.svg" alt=""><span class="ic-cell__name">GitHub Actions</span></div>
+        <div class="ic-cell"><img src="assets/icons/docker.svg" alt=""><span class="ic-cell__name">Docker</span></div>
+        <div class="ic-cell"><img src="assets/icons/kubernetes.svg" alt=""><span class="ic-cell__name">Kubernetes</span></div>
+        <div class="ic-cell"><img src="assets/icons/dbt.svg" alt=""><span class="ic-cell__name">dbt</span></div>
+        <div class="ic-cell"><img src="assets/icons/pytest.svg" alt=""><span class="ic-cell__name">pytest</span></div>
+        <div class="ic-cell"><img src="assets/icons/tableau.svg" alt=""><span class="ic-cell__name">Tableau</span></div>
+        <div class="ic-cell"><img src="assets/icons/power-bi.svg" alt=""><span class="ic-cell__name">Power BI</span></div>
+        <div class="ic-cell"><img src="assets/icons/sqlite.svg" alt=""><span class="ic-cell__name">SQLite</span></div>
       </div>
-
-      <div class="proj-sel-card" data-proj="lackey">
-        <div class="proj-sel-badge lackey-badge">HIPAA</div>
-        <div class="proj-sel-cat">Machine Learning</div>
-        <div class="proj-sel-name">Patient Churn Prediction</div>
-        <div class="proj-sel-tags"><span>Python</span><span>R / caret</span><span>XGBoost</span><span>ICD-10</span></div>
+      <div data-moment="marquee-row" data-moment-opts='{"speed": 36}'>
+        <ul class="mo-mq__track"><li>Claims data</li><li>Eligibility files</li><li>HL7 v2</li><li>FHIR R4</li><li>ICD-10</li><li>HIPAA</li><li>SOC 2</li><li>Health plans</li><li>Bank call reports</li><li>Retail transactions</li></ul>
       </div>
-
-      <div class="proj-sel-card" data-proj="ssrm">
-        <div class="proj-sel-badge ssrm-badge">Building</div>
-        <div class="proj-sel-cat">Multi-Agent AI</div>
-        <div class="proj-sel-name">Service by SSRM</div>
-        <div class="proj-sel-tags"><span>LangGraph</span><span>Kafka</span><span>PostgreSQL</span><span>React</span></div>
-      </div>
-
-      <div class="proj-sel-card" data-proj="enterprise">
-        <div class="proj-sel-badge ent-badge">Capstone</div>
-        <div class="proj-sel-cat">Analytics + ML</div>
-        <div class="proj-sel-name">Enterprise Analytics Platform</div>
-        <div class="proj-sel-tags"><span>DuckDB</span><span>FastAPI</span><span>scikit-learn</span><span>266 tests</span></div>
-      </div>
-
     </div>
+  </section>
 
-    <!-- DETAIL PANEL -->
-    <div class="proj-detail-panel rev d1">
-
-      <!-- FFIEC -->
-      <div class="proj-detail active" id="detail-ffiec">
-        <div class="proj-detail-left">
-          <div class="proj-detail-eyebrow">Production · Data Engineering + AI</div>
-          <h3 class="proj-detail-title">FFIEC Call Report Analytics Dashboard</h3>
-          <p class="proj-detail-desc">Makes 8 quarters of FFIEC Call Report data queryable in under 200ms, down from 8 to 15 seconds via the live API. Bank examiners and analysts currently download raw SDF zip files, calculate ratios manually, and have no way to compare peers dynamically. This platform eliminates all three friction points with a UBPR formula builder, multi-bank comparison, and a three-agent LangGraph AI assistant for natural-language regulatory analysis.</p>
-          <div class="proj-detail-arch">
-            <span class="an an-a">FFIEC SDF</span><span class="parr">→</span>
-            <span class="an an-b">PySpark</span><span class="parr">→</span>
-            <span class="an an-g">R2 Parquet</span><span class="parr">→</span>
-            <span class="an an-b">DuckDB httpfs</span><span class="parr">→</span>
-            <span class="an an-b">FastAPI</span><span class="parr">→</span>
-            <span class="an an-g">React/Vite</span><span class="parr">→</span>
-            <span class="an an-p">LangGraph</span><span class="parr">→</span>
-            <span class="an an-p">Gemini</span>
-          </div>
-          <div class="proj-detail-foot">
-            <a href="https://ffiec-call-report-builder.vercel.app/" target="_blank" rel="noopener" class="plb plb-g">Live App</a>
-            <a href="https://github.com/suyog12/ffiec-call-report-builder" target="_blank" rel="noopener" class="plb plb-b">GitHub</a>
-          </div>
-        </div>
-        <div class="proj-detail-right">
-          <div class="proj-stat-grid">
-            <div class="proj-stat"><div class="proj-stat-v">&lt;200ms</div><div class="proj-stat-l">Query latency</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">40x</div><div class="proj-stat-l">Speedup vs baseline</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">8,000+</div><div class="proj-stat-l">Banks covered</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">3</div><div class="proj-stat-l">AI agents</div></div>
-          </div>
-          <div class="proj-detail-tags">
-            <span class="ptag">Python</span><span class="ptag">PySpark</span><span class="ptag">DuckDB</span><span class="ptag">Cloudflare R2</span><span class="ptag">FastAPI</span><span class="ptag">React/Vite</span><span class="ptag">LangChain</span><span class="ptag">LangGraph</span><span class="ptag">Gemini</span><span class="ptag">Vercel</span>
-          </div>
+  <section class="section" id="education" style="--hm: 2" aria-labelledby="edu-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="edu-h">Education and certificates</h2></div>
+      <div class="grid grid--top fill">
+        <ul class="rows span-6">
+          <li><span class="rows__name">MS Business Analytics</span><p>William &amp; Mary, Mason School of Business</p><span class="rows__value">2026</span></li>
+          <li><span class="rows__name">B.Tech Computer Science</span><p>Vellore Institute of Technology</p><span class="rows__value">2022</span></li>
+        </ul>
+        <div class="ic-grid ic-grid--mosaic certs span-6 start-7">
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/specialization/certificate/9R3Q56AEUJRF" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/stanford-logo.png" alt=""></span><span><span class="ic-cell__name">Machine Learning</span><span class="ic-cell__meta">DeepLearning.AI and Stanford</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/professional-cert/BLT5E7F8NUT9" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/google-logo.png" alt=""></span><span><span class="ic-cell__name">Google Data Analytics</span><span class="ic-cell__meta">Google</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/specialization/59WJ75V8402C" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/duke-logo.png" alt=""></span><span><span class="ic-cell__name">Data Analysis with R</span><span class="ic-cell__meta">Duke University</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/6V4OA0Z3WCF5" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/upenn-logo.png" alt=""></span><span><span class="ic-cell__name">Marketing</span><span class="ic-cell__meta">University of Pennsylvania</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/LVF3XRVF82QD" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/upenn-logo.png" alt=""></span><span><span class="ic-cell__name">Operations</span><span class="ic-cell__meta">University of Pennsylvania</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/XPL2KL69NY77" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/upenn-logo.png" alt=""></span><span><span class="ic-cell__name">Financial accounting</span><span class="ic-cell__meta">University of Pennsylvania</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/QJX6QA5RYEJS" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/upenn-logo.png" alt=""></span><span><span class="ic-cell__name">Corporate finance</span><span class="ic-cell__meta">University of Pennsylvania</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/CJSX7HF48KTJ" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/hkust.png" alt=""></span><span><span class="ic-cell__name">React development</span><span class="ic-cell__meta">HKUST</span></span></a>
+          <a class="ic-cell" href="https://www.coursera.org/account/accomplishments/verify/WL2E278C3V6A" target="_blank" rel="noopener"><span class="ic-tile"><img src="images/University-of-Minnesota-Logo.png" alt=""></span><span><span class="ic-cell__name">Software testing</span><span class="ic-cell__meta">University of Minnesota</span></span></a>
         </div>
       </div>
+    </div>
+  </section>
+</main>
 
-      <!-- LACKEY -->
-      <div class="proj-detail" id="detail-lackey">
-        <div class="proj-detail-left">
-          <div class="proj-detail-eyebrow">Academic · Machine Learning · HIPAA</div>
-          <h3 class="proj-detail-title">Lackey Free Clinic - Patient Churn Prediction</h3>
-          <p class="proj-detail-desc">End-to-end ML pipeline on HIPAA-restricted clinical data for a free clinic serving underinsured patients in Williamsburg, VA. The goal was to predict which patients were likely to disengage so the clinic could reach out before they churned. ICD-9 to ICD-10 mapping at under 2% unknown rate, Charlson and Elixhauser comorbidity scoring, and a seven-model comparison via R caret with specialty-specific OB/GYN submodels and a 365-day lookahead window.</p>
-          <div class="proj-detail-arch">
-            <span class="an an-a">Raw EHR CSVs</span><span class="parr">→</span>
-            <span class="an an-b">ICD-10 mapping</span><span class="parr">→</span>
-            <span class="an an-b">Comorbidity scores</span><span class="parr">→</span>
-            <span class="an an-p">Feature engineering</span><span class="parr">→</span>
-            <span class="an an-g">7 models / caret</span><span class="parr">→</span>
-            <span class="an an-g">ROC / AUC eval</span>
-          </div>
-          <div class="proj-detail-foot">
-            <span class="plb plb-b" style="opacity:.5;cursor:default">HIPAA Restricted - code private</span>
-          </div>
+<footer class="footer closing footer--dark" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Work with Suyog</h2><p class="t-lead">Integration, data engineering or a guest class. Based in Kathmandu, working with U.S. teams.</p></div>
+        <a class="btn btn--primary" href="mailto:mainalisuyog0@gmail.com">Email Suyog<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Suyog Mainali</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Suyog Mainali</a>
+          <p class="footer__lede">Integration engineer at Zakipoint Health and part-time lecturer at Ace, Kathmandu.</p>
         </div>
-        <div class="proj-detail-right">
-          <div class="proj-stat-grid">
-            <div class="proj-stat"><div class="proj-stat-v">&lt;2%</div><div class="proj-stat-l">ICD-10 unknown rate</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">7</div><div class="proj-stat-l">ML algorithms tested</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">365</div><div class="proj-stat-l">Day prediction window</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">2</div><div class="proj-stat-l">Specialty submodels</div></div>
-          </div>
-          <div class="proj-detail-tags">
-            <span class="ptag">Python</span><span class="ptag">R</span><span class="ptag">tidyverse</span><span class="ptag">caret</span><span class="ptag">randomForest</span><span class="ptag">xgboost</span><span class="ptag">glmnet</span><span class="ptag">pROC</span><span class="ptag">ICD-10</span><span class="ptag">HIPAA</span>
-          </div>
-        </div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Zakipoint</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Teaching</h3><ul><li><a href="#teaching">Ace</a></li><li><a href="#education">Education</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Profiles</h3><ul><li><a href="https://www.linkedin.com/in/suyog41/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/suyog12" target="_blank" rel="noopener">GitHub</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mainalisuyog0@gmail.com">Email</a></li><li><a href="resume.html">Résumé</a></li></ul></div>
       </div>
-
-      <!-- SSRM -->
-      <div class="proj-detail" id="detail-ssrm">
-        <div class="proj-detail-left">
-          <div class="proj-detail-eyebrow">In Development · Multi-Agent AI · Service Intelligence</div>
-          <h3 class="proj-detail-title">Service by SSRM</h3>
-          <p class="proj-detail-desc">A multi-agent AI platform being built to transform how service businesses manage operations, client relationships, and business intelligence. A LangGraph agent network splits work across a scheduling agent, a client intelligence agent, and an analytics agent that generates plain-language business summaries. Every agent action is logged and reversible, served through a FastAPI backend with event-sourced PostgreSQL and Kafka for real-time sync.</p>
-          <div class="proj-detail-arch">
-            <span class="an an-a">Service data</span><span class="parr">→</span>
-            <span class="an an-b">FastAPI backend</span><span class="parr">→</span>
-            <span class="an an-b">PostgreSQL + Kafka</span><span class="parr">→</span>
-            <span class="an an-p">LangGraph agents</span><span class="parr">→</span>
-            <span class="an an-g">React dashboard</span>
-          </div>
-          <div class="proj-detail-foot">
-            <span class="plb plb-b" style="opacity:.5;cursor:default">In Development</span>
-          </div>
-        </div>
-        <div class="proj-detail-right">
-          <div class="proj-stat-grid">
-            <div class="proj-stat"><div class="proj-stat-v">3</div><div class="proj-stat-l">Specialized agents</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">Event</div><div class="proj-stat-l">Sourced architecture</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">Real-time</div><div class="proj-stat-l">Kafka sync</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">Full</div><div class="proj-stat-l">Audit trail</div></div>
-          </div>
-          <div class="proj-detail-tags">
-            <span class="ptag">Python</span><span class="ptag">LangGraph</span><span class="ptag">LangChain</span><span class="ptag">FastAPI</span><span class="ptag">PostgreSQL</span><span class="ptag">Kafka</span><span class="ptag">React</span><span class="ptag">Anthropic Claude API</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- ENTERPRISE -->
-      <div class="proj-detail" id="detail-enterprise">
-        <div class="proj-detail-left">
-          <div class="proj-detail-eyebrow">W&amp;M MSBA Capstone · Data Engineering + ML</div>
-          <h3 class="proj-detail-title">Enterprise Analytics and ML Platform</h3>
-          <p class="proj-detail-desc">End-to-end analytics and ML platform built for a Fortune 9 enterprise partner as the William and Mary MSBA capstone. Handles 110.4M transactions representing $8.23B in revenue. Dimensional star schema with incremental ETL, DuckDB columnar engine at sub-500ms P95, an 8-signal hybrid recommendation engine at 91.9% hit rate versus 70.2% baseline, and a full pytest suite at 98.87% pass rate.</p>
-          <div class="proj-detail-arch">
-            <span class="an an-a">110.4M transactions</span><span class="parr">→</span>
-            <span class="an an-b">ETL / Star schema</span><span class="parr">→</span>
-            <span class="an an-b">DuckDB + PostgreSQL</span><span class="parr">→</span>
-            <span class="an an-p">ML engine (8 signals)</span><span class="parr">→</span>
-            <span class="an an-g">FastAPI (53 endpoints)</span>
-          </div>
-          <div class="proj-detail-foot">
-            <a href="https://github.com/suyog12/capstone" target="_blank" rel="noopener" class="plb plb-b">GitHub</a>
-          </div>
-        </div>
-        <div class="proj-detail-right">
-          <div class="proj-stat-grid">
-            <div class="proj-stat"><div class="proj-stat-v">110.4M</div><div class="proj-stat-l">Transactions processed</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">91.9%</div><div class="proj-stat-l">ML hit rate</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">266</div><div class="proj-stat-l">Automated tests</div></div>
-            <div class="proj-stat"><div class="proj-stat-v">98.87%</div><div class="proj-stat-l">Test pass rate</div></div>
-          </div>
-          <div class="proj-detail-tags">
-            <span class="ptag">Python</span><span class="ptag">SQL</span><span class="ptag">PostgreSQL</span><span class="ptag">DuckDB</span><span class="ptag">scikit-learn</span><span class="ptag">XGBoost</span><span class="ptag">FastAPI</span><span class="ptag">React</span><span class="ptag">pytest</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- SUPPORTING PROJECTS DIVIDER -->
-    <div class="proj-divider rev d2">Other Projects</div>
-    <div class="pf-row rev d2">
-      <button class="pf on" data-cat="all">All</button>
-      <button class="pf" data-cat="data-eng">Data Engineering</button>
-      <button class="pf" data-cat="analytics">Analytics</button>
-      <button class="pf" data-cat="ai">AI / LLM</button>
-      <button class="pf" data-cat="other">Other</button>
-    </div>
-    <div class="pg" id="pg"></div>
-
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="sec">
-  <div class="gn">04</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">04 <span>- skills</span></div>
-    <h2 class="sec-h">Technical Stack</h2>
-    <div class="sk-table rev">
-      <div class="sk-row"><div class="sk-cat">AI / LLM</div><div class="sk-tags"><span class="stag hi">LangGraph</span><span class="stag hi">LangChain</span><span class="stag hi">RAG Pipelines</span><span class="stag hi">pgvector / FAISS</span><span class="stag hi">LLM Evaluation</span><span class="stag hi">MLOps / LLMOps</span><span class="stag wm">Claude API</span><span class="stag wm">OpenAI API</span><span class="stag wm">Gemini</span><span class="stag">PyTorch</span><span class="stag">Hugging Face</span><span class="stag">Fine-tuning (LoRA)</span></div></div>
-      <div class="sk-row"><div class="sk-cat">Data Engineering</div><div class="sk-tags"><span class="stag hi">PySpark</span><span class="stag hi">Spark SQL</span><span class="stag hi">Apache Airflow</span><span class="stag hi">dbt</span><span class="stag hi">DuckDB</span><span class="stag">Kafka</span><span class="stag">Delta Lake</span><span class="stag">Hadoop / HDFS</span><span class="stag">Parquet</span></div></div>
-      <div class="sk-row"><div class="sk-cat">Cloud</div><div class="sk-tags"><span class="stag hi">AWS (S3, Glue, EMR, Lambda, Redshift)</span><span class="stag">GCP (BigQuery, Dataproc)</span><span class="stag">Azure Databricks</span><span class="stag">Cloudflare R2</span></div></div>
-      <div class="sk-row"><div class="sk-cat">Databases</div><div class="sk-tags"><span class="stag hi">PostgreSQL</span><span class="stag hi">Snowflake</span><span class="stag">Redshift</span><span class="stag">MySQL</span><span class="stag">MongoDB</span><span class="stag">Elasticsearch</span></div></div>
-      <div class="sk-row"><div class="sk-cat">Languages</div><div class="sk-tags"><span class="stag hi">Python</span><span class="stag hi">SQL</span><span class="stag">Java</span><span class="stag">R</span><span class="stag">TypeScript</span><span class="stag">Bash</span></div></div>
-      <div class="sk-row"><div class="sk-cat">APIs &amp; Applications</div><div class="sk-tags"><span class="stag hi">FastAPI</span><span class="stag hi">React / Vite</span><span class="stag">Spring Boot</span><span class="stag">Flask</span><span class="stag">SSE Streaming</span><span class="stag">JWT / OAuth</span></div></div>
-      <div class="sk-row"><div class="sk-cat">DevOps &amp; Governance</div><div class="sk-tags"><span class="stag">Docker</span><span class="stag">Kubernetes</span><span class="stag">Terraform</span><span class="stag">GitHub Actions</span><span class="stag">HIPAA / HITRUST</span><span class="stag">SOC 2</span><span class="stag">ICD-10</span><span class="stag">FHIR R4</span></div></div>
-      <div class="sk-row"><div class="sk-cat">Analytics &amp; BI</div><div class="sk-tags"><span class="stag">Power BI</span><span class="stag">Tableau</span><span class="stag">Plotly Dash</span><span class="stag">scikit-learn</span><span class="stag">XGBoost</span><span class="stag">Statistical Modeling</span><span class="stag">R / caret</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!--  EDUCATION  -->
-<section id="education" class="sec">
-  <div class="gn">05</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">05 <span>- education &amp; certifications</span></div>
-    <h2 class="sec-h">Academic &amp;<br><span class="dim">Credentials</span></h2>
-    <div class="edu-g rev">
-      <div class="edu-c"><img src="images/william_and_mary.png" alt="W&M" class="edu-logo"><div><div class="edu-deg">MS Business Analytics</div><div class="edu-school">William &amp; Mary - Mason School of Business</div><div class="edu-dt">Aug 2025 - May 2026</div><div class="edu-note">Graduate Research Assistant - Completed May 2026</div></div></div>
-      <div class="edu-c"><img src="images/vit_logo.jpeg" alt="VIT" class="edu-logo"><div><div class="edu-deg">B.Tech Computer Science Engineering</div><div class="edu-school">Vellore Institute of Technology</div><div class="edu-dt">Aug 2018 - May 2022</div><div class="edu-note">Data Engineering - Distributed Systems - Algorithms</div></div></div>
-    </div>
-    <div style="font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.1em;text-transform:uppercase;margin:36px 0 14px">Professional certifications</div>
-    <div class="cert-g rev d1">
-      <div class="cert-c"><img src="images/packt-logo.png" class="cert-logo" alt="Packt"><div><div class="cert-n">Mastering Azure Databricks for Data Engineers</div><div class="cert-i">Packt - Coursera</div><a href="https://www.coursera.org/account/accomplishments/specialization/E88JL856503G" target="_blank" class="cert-lk">View certificate</a></div></div>
-      <div class="cert-c"><img src="images/google-logo.png" class="cert-logo" alt="Google"><div><div class="cert-n">Google Data Analytics</div><div class="cert-i">Google - Coursera</div><a href="https://www.coursera.org/account/accomplishments/professional-cert/BLT5E7F8NUT9" target="_blank" class="cert-lk">View certificate</a></div></div>
-      <div class="cert-c"><img src="images/duke-logo.png" class="cert-logo" alt="Duke"><div><div class="cert-n">Data Analysis with R</div><div class="cert-i">Duke University - Coursera</div><a href="https://www.coursera.org/account/accomplishments/specialization/59WJ75V8402C" target="_blank" class="cert-lk">View certificate</a></div></div>
-      <div class="cert-c"><img src="images/stanford-logo.png" class="cert-logo" alt="Deeplearning-Stanford"><div><div class="cert-n">Machine Learning</div><div class="cert-i">DeepLearning.AI and Stanford University - Coursera</div><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/9R3Q56AEUJRF" target="_blank" class="cert-lk">View certificate</a></div></div>
-    </div>
-    <div style="font-family:var(--mono);font-size:10px;color:var(--g2);letter-spacing:.1em;text-transform:uppercase;margin:28px 0 14px">Course certifications</div>
-    <div class="cert-g rev d2">
-      <div class="cert-c"><img src="images/upenn-logo.png" class="cert-logo" alt="UPenn"><div><div class="cert-n">Introduction to Marketing</div><div class="cert-i">University of Pennsylvania</div><a href="https://www.coursera.org/account/accomplishments/verify/6V4OA0Z3WCF5" target="_blank" class="cert-lk">View</a></div></div>
-      <div class="cert-c"><img src="images/upenn-logo.png" class="cert-logo" alt="UPenn"><div><div class="cert-n">Introduction to Operations Management</div><div class="cert-i">University of Pennsylvania</div><a href="https://www.coursera.org/account/accomplishments/verify/LVF3XRVF82QD" target="_blank" class="cert-lk">View</a></div></div>
-      <div class="cert-c"><img src="images/upenn-logo.png" class="cert-logo" alt="UPenn"><div><div class="cert-n">Financial Accounting</div><div class="cert-i">University of Pennsylvania</div><a href="https://www.coursera.org/account/accomplishments/verify/XPL2KL69NY77" target="_blank" class="cert-lk">View</a></div></div>
-      <div class="cert-c"><img src="images/upenn-logo.png" class="cert-logo" alt="UPenn"><div><div class="cert-n">Corporate Finance</div><div class="cert-i">University of Pennsylvania</div><a href="https://www.coursera.org/account/accomplishments/verify/QJX6QA5RYEJS" target="_blank" class="cert-lk">View</a></div></div>
-      <div class="cert-c"><img src="images/hkust.png" class="cert-logo" alt="HKUST"><div><div class="cert-n">React Development</div><div class="cert-i">HKUST - Coursera</div><a href="https://www.coursera.org/account/accomplishments/verify/CJSX7HF48KTJ" target="_blank" class="cert-lk">View</a></div></div>
-      <div class="cert-c"><img src="images/University-of-Minnesota-Logo.png" class="cert-logo" alt="UMN"><div><div class="cert-n">Software Testing</div><div class="cert-i">University of Minnesota</div><a href="https://www.coursera.org/account/accomplishments/verify/WL2E278C3V6A" target="_blank" class="cert-lk">View</a></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- RESUME -->
-<section id="resume" class="sec">
-  <div class="gn">06</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">06 <span>- résumé</span></div>
-    <h2 class="sec-h">Open to <em>Senior AI Engineer</em>,<br><span class="dim">Senior Data Engineer, ML Engineer</span></h2>
-
-    <div class="resume-cards rev">
-      <div class="resume-role-card">
-        <div class="rrc-icon">AI</div>
-        <div class="rrc-title">AI Engineer</div>
-        <div class="rrc-level">Senior / Lead</div>
-        <div class="rrc-desc">LangGraph agentic systems, RAG architectures, LLMOps, production model deployment.</div>
-      </div>
-      <div class="resume-role-card">
-        <div class="rrc-icon">DE</div>
-        <div class="rrc-title">Senior Data Engineer</div>
-        <div class="rrc-level">Senior / Staff</div>
-        <div class="rrc-desc">10TB+ scale pipelines, Spark, Airflow, cloud data platforms, SLA governance.</div>
-      </div>
-      <div class="resume-role-card">
-        <div class="rrc-icon">ML</div>
-        <div class="rrc-title">ML Engineer</div>
-        <div class="rrc-level">Senior</div>
-        <div class="rrc-desc">Feature pipelines, clinical ML, PyTorch, scikit-learn, production model serving.</div>
-      </div>
-      <div class="resume-role-card">
-        <div class="rrc-icon">HC</div>
-        <div class="rrc-title">Healthcare Data Engineer</div>
-        <div class="rrc-level">Senior</div>
-        <div class="rrc-desc">Claims, EHR, HIPAA, ICD-10, HL7/FHIR, payer and provider data platforms.</div>
-      </div>
-    </div>
-
-    <div class="resume-dl-strip rev d2">
-      <div class="rdl-left">
-        <div class="rdl-label">Download Résumé</div>
-        <div class="rdl-note"><strong style="color:var(--w)">Suyog Mainali Resume.pdf</strong></div>
-        <div class="rdl-meta">Open to remote, hybrid, or on-site</div>
-      </div>
-      <div class="rdl-btns">
-        <a href="files/Suyog Mainali Resume.pdf" download="Suyog Mainali Resume.pdf" class="btn-lime">Download PDF</a>
-        <a href="files/Suyog Mainali Resume.pdf" target="_blank" rel="noopener" class="btn-ghost">Preview</a>
+      <div class="footer__legal">
+        <span>&copy; 2026 Suyog Mainali</span>
+        <span class="t-small muted">Product names and logos are trademarks of their owners</span>
       </div>
     </div>
   </div>
-</section>
-
-<!--  CONTACT  -->
-<section id="contact" class="sec">
-  <div class="gn">07</div>
-  <div class="sec-inner">
-    <div class="sec-lbl">07 <span>- contact</span></div>
-    <h2 class="sec-h">Let's Work<br><span class="dim">Together</span></h2>
-  </div>
-  <div class="con-g rev" style="margin:0 52px">
-    <div class="con-col">
-      <p class="con-desc">Seeking AI Engineer, Senior Data Engineer, or ML Engineering roles starting Summer and Fall 2026. Open to remote, hybrid, or on-site anywhere in the U.S.</p>
-      <div class="c-items">
-        <a href="mailto:mainalisuyog0@gmail.com" class="c-it"><div class="c-ic">✉</div><div><div class="c-lb">Email</div><div class="c-vl">mainalisuyog0@gmail.com</div></div></a>
-        <a href="tel:+17572068339" class="c-it"><div class="c-ic">☎</div><div><div class="c-lb">Phone</div><div class="c-vl">+1 (757) 206-8339</div></div></a>
-        <div class="c-it" style="cursor:default"><div class="c-ic">📍</div><div><div class="c-lb">Location</div><div class="c-vl">Morrisville, NC - Open to relocate</div></div></div>
-      </div>
-    </div>
-    <div class="con-col">
-      <!-- SEND EMAIL VIA FORMSPREE - FREE TIER (50 submissions/month, no backend needed)
-           SETUP: go to formspree.io, create free account, create new form, get your form ID.
-           Replace "YOUR_FORM_ID" below with e.g. "xwkgqnbe" -->
-      <div class="form-ttl">Send me a message</div>
-      <form class="email-form" id="contact-form"
-            action="https://formspree.io/f/xkoplppa"
-            method="POST">
-        <div class="ef-row">
-          <input class="ef-input" type="text" name="name" placeholder="Your name" required autocomplete="name">
-          <input class="ef-input" type="email" name="email" placeholder="Your email" required autocomplete="email">
-        </div>
-        <input class="ef-input" type="text" name="subject" placeholder="Subject (e.g. Data Engineer opportunity at Acme)" required>
-        <textarea class="ef-ta" name="message" placeholder="Your message..." required></textarea>
-        <input type="hidden" name="_subject" value="New message from portfolio">
-        <input type="hidden" name="_next" value="">
-        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-          <button type="submit" class="ef-submit" id="ef-btn">Send Message</button>
-          <div class="ef-msg" id="ef-msg"></div>
-        </div>
-      </form>
-
-      <div style="margin-top:28px;padding-top:24px;border-top:1px solid var(--rule)">
-        <div class="form-ttl" style="margin-bottom:14px">Connect</div>
-        <div class="social-row">
-          <a href="https://www.linkedin.com/in/suyog41/" target="_blank" rel="noopener" class="soc-btn">
-            <svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 8.75h4.55V24H.22V8.75zM8.72 8.75h4.36v2.08h.06c.61-1.15 2.11-2.37 4.34-2.37 4.64 0 5.49 3.05 5.49 7.02V24h-4.54v-7.45c0-1.78-.03-4.07-2.49-4.07-2.5 0-2.88 1.95-2.88 3.95V24H8.72V8.75z"/></svg>
-            LinkedIn
-          </a>
-          <a href="https://github.com/suyog12" target="_blank" rel="noopener" class="soc-btn">
-            <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.417 2.865 8.163 6.83 9.487.5.088.68-.232.68-.518 0-.256-.015-.93-.015-1.85 0-.613.207-1.168.56-1.564-.86-.186-1.764-.428-1.764-.428-1.428-1.353-2.616-1.808-2.616-1.808-1.07-.75-.08-.735-.08-.735.808.056 1.23.834 1.23.834.72 1.233 1.88.875 2.336.666.072-.518.28-.875.508-1.07-1.777-.2-3.644-.888-3.644-3.953 0-.875.31-1.59.818-2.15-.082-.2-.356-1.018.077-2.112 0 0 .668-.215 2.18.82.634-.176 1.308-.264 1.98-.267.672.003 1.346.091 1.98.267 1.512-1.035 2.18-.82 2.18-.82.434 1.094.16 1.912.078 2.112.508.56.818 1.275.818 2.15 0 3.073-1.868 3.753-3.65 3.945.29.25.55.73.55 1.472 0 1.07-.015 1.94-.015 2.213 0 .288.18.608.688.512C19.135 20.177 22 16.432 22 12.017 22 6.484 17.522 2 12 2z"/></svg>
-            GitHub
-          </a>
-        </div>
-        <div class="av-block">
-          <div class="av-pill">Available</div>
-          <div class="av-note"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Credits -->
-<footer>
-  <span>© <span id="yr"></span> Suyog Mainali</span>
-  <span>HTML · CSS · JS · Chart.js · GitHub Pages</span>
-  <span>Morrisville, NC</span>
 </footer>
-</div>
 
-<script>
-'use strict';
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:mainalisuyog0@gmail.com">Email Suyog</a>
+</nav>
 
-/*  SUPPORTING PROJECTS (FFIEC + Lackey + SSRM + Enterprise Analytics are spotlight cards above)  */
-const PD=[
-
-
-  {id:'siftline',n:'Siftline - Document QA',s:'deployed',sb:'sb-t',cat:'ai',img:'images/siftline-thumb.png',
-   url:'https://shiftline.streamlit.app/',gh:'https://github.com/suyog12/Siftline',feat:false,
-   desc:'Private, grounded Q and A with summarization for PDF, DOCX, and TXT. Dense FAISS + sparse TF-IDF score fusion, optional cross-encoder re-ranking. Strict QA - answers capped to 1–3 sentences from retrieved chunks only.',
-   arch:[['PDF/DOCX/TXT','an-x'],['Chunker','an-b'],['FAISS dense','an-p'],['TF-IDF sparse','an-p'],['Score fusion','an-b'],['flan-t5 QA','an-g']],
-   tags:['Python','Streamlit','FAISS','TF-IDF','sentence-transformers','flan-t5-base','distilbart'],
-   how:'Dense + BM25-style sparse scores fused via weighted sum. Cross-encoder reranks. QA prompt forbids guessing. Map-reduce prevents token overflow on large files. All in-memory.'},
-  {id:'dei',n:'DEI Downloader',s:'deployed',sb:'sb-g',cat:'data-eng',img:null,
-   url:'https://dei-downloader-web.onrender.com/',gh:'https://github.com/suyog12/dei_download',feat:false,
-   desc:'Web app that bundles the raw indicators behind the Tufts Digital Evolution Index 2025 into a single spreadsheet download. Select pillars, pick a year range, click download. Pulls free public indicators from 7+ authoritative APIs including World Bank (WDI, Findex, WGI, WIPO, UNESCO), Our World in Data, and IMF DataMapper, covering 125 DEI economies with ISO-3 codes and regional groupings.',
-   arch:[['World Bank APIs','an-a'],['OWID / IMF','an-a'],['FastAPI orchestrator','an-b'],['Parallel fetch','an-b'],['openpyxl builder','an-g'],['React + Vite','an-g']],
-   tags:['Python','FastAPI','React','TypeScript','Vite','openpyxl','World Bank API','IMF API','Our World in Data','Render'],
-   how:'Parallel async dispatch fetches from 7 source modules simultaneously. orchestrator.py coordinates the fetch, normalizes schemas, and assembles a multi-sheet xlsx using openpyxl (no pandas, keeps container small). Manual and subscription sources appear as download instructions rather than auto-fetches. Frontend is a single React page that talks to the backend over JSON. Deployed on Render with a keepalive GitHub Action to prevent cold starts.'},
-
-  {id:'amzn1',n:'Amazon Reviews ETL (SerpAPI)',s:'complete',sb:'sb-x',cat:'data-eng',img:'images/amazon-reviews-serpapi-thumb.png',
-   url:null,gh:'https://github.com/suyog12/amazon_reviews_etl_pipeline_using_serpapi',feat:false,
-   desc:'ETL pipeline built for Prof. Seth Li at William and Mary to support research on consumer buying patterns. Collects Amazon product metadata and customer reviews via SerpAPI, stores in PostgreSQL on Aiven Cloud with SSL, and exposes a Flask REST API with a web dashboard for URL management, progress tracking, and CSV export. Incremental processing skips already-scraped ASINs.',
-   arch:[['URL to ASIN','an-x'],['BeautifulSoup','an-a'],['SerpAPI','an-a'],['Flask API','an-b'],['PostgreSQL','an-g']],
-   tags:['Python','Flask','PostgreSQL','SerpAPI','BeautifulSoup','Aiven Cloud'],
-   how:'Background-thread ETL. etl_log tracks last_extracted per ASIN. Parameterized queries. 2s delay + browser headers. SSL via Aiven ca.pem.'},
-  {id:'d100',n:'$100 Question - Stock Dashboard',s:'deployed',sb:'sb-t',cat:'analytics',img:'images/100-question-thumb.png',
-   url:'https://final-group-project-dash-app-team-9.onrender.com',gh:'https://github.com/suyog12/Final-Group-Project---Dash-App-Team-9',feat:false,
-   desc:'Multi-page Plotly Dash: normalized $100 growth curves, candlestick with 20/50-day MAs, rolling volatility. Alpha Vantage API, Werkzeug auth.',
-   arch:[['Alpha Vantage','an-a'],['Python','an-b'],['Plotly Dash','an-b'],['SQLite','an-x'],['Render','an-g']],
-   tags:['Python','Plotly Dash','Alpha Vantage API','Werkzeug','Render'],
-   how:'pct_change().add(1).cumprod()*100 normalizes to $100. Volatility: rolling(w).std()*sqrt(252)*100. CSV cache fallback on rate limit.'},
-  {id:'fred',n:'FRED Macro Dashboard',s:'complete',sb:'sb-x',cat:'analytics',img:'images/mini_finance_dashboard.png',
-   url:null,gh:'https://github.com/suyog12/CBTA-Fred-Dashboard-Team-9',feat:false,
-   desc:'Plotly Dash: Inflation (YoY%) vs Federal Funds Rate (3-month MA) via FRED API.',
-   arch:[['FRED API','an-a'],['fredapi','an-b'],['Pandas','an-x'],['Plotly Dash','an-b']],
-   tags:['Python','Plotly Dash','FRED API','pandas','python-dotenv'],
-   how:'CPI: .pct_change(12)*100. Fed funds: rolling(3).mean(). API key via python-dotenv.'},
-  {id:'nvda',n:'NVDA Volatility Analyzer',s:'complete',sb:'sb-x',cat:'analytics',img:null,
-   url:null,gh:'https://github.com/zzitsluke/Team-9-Yahoo',feat:false,
-   desc:'NVIDIA stock price vs 30-day rolling volatility (3yr). ThemeChangerAIO dark/light toggle. Team: Vanessa Broadrup, Luke Kovats, Bryce Marin.',
-   arch:[['yfinance','an-a'],['Pandas rolling','an-x'],['Plotly go','an-b'],['ThemeChangerAIO','an-p']],
-   tags:['Python','Dash','yfinance','Plotly','dash-bootstrap-components'],
-   how:'rolling(30).std()*100. Price on y-left, vol on y2-right. ThemeChangerAIO rebuilds with template_from_url.'},
-  {id:'enc',n:'Hybrid Encryption Dashboard',s:'deployed',sb:'sb-t',cat:'other',img:'images/hybrid-encryption.png',
-   url:'https://hybridencryption.streamlit.app/',gh:'https://github.com/suyog12/hybridEncryption',feat:false,
-   desc:'AES-256-GCM + RSA-OAEP hybrid encryption demo. JSON bundle output with encrypted key, nonce, ciphertext, and GCM auth tag.',
-   arch:[['Plaintext','an-x'],['AES-256-GCM','an-b'],['RSA-OAEP','an-p'],['JSON bundle','an-g']],
-   tags:['Python','Streamlit','cryptography PyCA','AES-256-GCM','RSA-OAEP'],
-   how:'AESGCM.encrypt(nonce,plaintext,aad). RSA-OAEP wraps session key. GCM tag provides tamper detection.'},
-  {id:'traffic',n:'Smart Traffic Light System',s:'complete',sb:'sb-x',cat:'other',img:'images/smart_traffic_light.jpg',
-   url:null,gh:'https://github.com/iipacii/Smart-Traffic-Light',feat:false,
-   desc:'IoT adaptive traffic signal using OpenCV. Vehicle density per lane drives dynamic green light duration. Simulation validates before hardware deployment.',
-   arch:[['Camera feed','an-a'],['OpenCV','an-b'],['Vehicle count','an-x'],['Adaptive timing','an-p'],['Controller','an-g']],
-   tags:['Python','OpenCV','IoT','Computer Vision','Simulation'],
-   how:'Background subtraction + contour detection counts vehicles. High density extends green. Simulation validates pre-deployment.'},
-  {id:'amzn2',n:'Amazon ETL (Playwright)',s:'complete',sb:'sb-x',cat:'data-eng',img:'images/amazon-etl-thumb.png',
-   url:null,gh:'https://github.com/suyog12/Amazon-Reviews-ETL-Pipeline',feat:false,
-   desc:'Async ETL using Playwright for JS-rendered pages. ASIN + review_date composite key for dedup. PostgreSQL incremental upsert.',
-   arch:[['Playwright headless','an-a'],['asyncio','an-b'],['Schema check','an-x'],['PostgreSQL upsert','an-g']],
-   tags:['Python','Playwright','asyncio','PostgreSQL','ETL'],
-   how:'Headless Chromium after full JS render. asyncio concurrent fetches. Composite key prevents duplicates.'}
-];
-
-/*  BUILD PROJECTS  */
-(function(){
-  const grid=document.getElementById('pg');
-  if(!grid)return;
-  PD.forEach((p,i)=>{
-    const card=document.createElement('div');
-    card.className='pc'+(p.feat?' feat':'');
-    card.dataset.cat=p.cat;
-    const num=String(i+1).padStart(2,'0');
-    const thumb=p.img
-      ?`<img src="${p.img}" alt="${p.n}" class="pc-img" loading="lazy" onerror="this.style.display='none'">`
-      :`<div class="pc-ph"><div class="pc-ph-glow"></div><div class="pc-ph-cat">${p.cat.replace('-',' ')}</div><div class="pc-ph-n">${p.n.split('-')[0].split('(')[0].trim()}</div></div>`;
-    const archH=p.arch.map(([n,c],j)=>`<span class="an ${c}">${n}</span>${j<p.arch.length-1?'<span class="parr">→</span>':''}`).join('');
-    const tagsH=p.tags.map(t=>`<span class="ptag">${t}</span>`).join('');
-    const linksH=[
-      p.url?`<a href="${p.url}" target="_blank" rel="noopener" class="plb plb-g">Live App</a>`:'',
-      p.gh?`<a href="${p.gh}" target="_blank" rel="noopener" class="plb plb-b">GitHub</a>`:'',
-      (!p.url&&!p.gh)?`<span class="plb plb-b" style="opacity:.4;cursor:default">HIPAA Restricted</span>`:''
-    ].join('');
-    card.innerHTML=`<div class="pc-num">${num}</div>${thumb}
-    <div class="pc-body">
-      <div class="pc-top"><div class="pc-title">${p.n}</div><span class="sbg ${p.sb}">${p.s}</span></div>
-      <div class="pc-desc">${p.desc}</div>
-      <div class="pc-arch"><span class="al">arch</span>${archH}</div>
-      <div class="pc-tags">${tagsH}</div>
-      <div class="pc-how"><strong>How it works</strong><div class="pc-how-body"></div></div>
-      <div class="pc-foot"><div class="pc-links">${linksH}</div><button class="exp-btn">How it works</button></div>
-    </div>`;
-    // Set how-it-works content as HTML (supports <br>, <strong> etc)
-    const howBody = card.querySelector('.pc-how-body');
-    if(howBody) howBody.innerHTML = p.how;
-
-    card.querySelector('.exp-btn').addEventListener('click',function(){
-      const ex=card.classList.toggle('exp');
-      this.textContent=ex?'Close':'How it works';
-    });
-    grid.appendChild(card);
-  });
-  document.querySelectorAll('.pf').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      document.querySelectorAll('.pf').forEach(b=>b.classList.remove('on'));
-      btn.classList.add('on');
-      const cat=btn.dataset.cat;
-      document.querySelectorAll('.pc').forEach(c=>c.classList.toggle('gone',cat!=='all'&&c.dataset.cat!==cat));
-      // Adjust columns dynamically based on visible card count
-      const grid=document.getElementById('pg');
-      const visible=grid.querySelectorAll('.pc:not(.gone)').length;
-      grid.style.gridTemplateColumns=visible<=1?'1fr':visible===2?'1fr 1fr':'repeat(3,1fr)';
-    });
-  });
-})();
-
-/*  SIDE DOTS + TOP NAV  */
-const dots=document.querySelectorAll('.dot');
-const secs=document.querySelectorAll('section[id]');
-const tbAs=document.querySelectorAll('.tb-links a');
-function updateNav(){
-  let cur='hero';
-  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.id;});
-  dots.forEach(d=>d.classList.toggle('on',d.dataset.sec===cur));
-  tbAs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
-}
-dots.forEach(d=>{
-  d.addEventListener('click',()=>{
-    const t=document.getElementById(d.dataset.sec);
-    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
-  });
-});
-document.querySelectorAll('a[href^="#"]').forEach(a=>{
-  a.addEventListener('click',e=>{
-    const t=document.querySelector(a.getAttribute('href'));
-    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
-  });
-});
-const pb=document.getElementById('prog');
-window.addEventListener('scroll',()=>{
-  updateNav();
-  const h=document.documentElement.scrollHeight-window.innerHeight;
-  pb.style.transform=`scaleX(${window.scrollY/h})`;
-},{passive:true});
-updateNav();
-
-/*  EXPERIENCE ACCORDION  */
-document.querySelectorAll('.exp-trig').forEach(tr=>{
-  tr.addEventListener('click',()=>{
-    const row=tr.closest('.exp-row');
-    const body=row.querySelector('.exp-body');
-    const was=row.classList.contains('open');
-    document.querySelectorAll('.exp-row').forEach(r=>{r.classList.remove('open');r.querySelector('.exp-body').classList.remove('open');});
-    if(!was){row.classList.add('open');body.classList.add('open');}
-  });
-});
-
-/*  SCROLL REVEAL  */
-const ro=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');});},{threshold:.06});
-document.querySelectorAll('.rev').forEach(el=>ro.observe(el));
-
-/*  COUNTERS  */
-function animC(el){
-  const t=parseFloat(el.dataset.t),s=el.dataset.s||'',dur=1500,st=performance.now();
-  const fl=t!==Math.floor(t);
-  function tick(n){const p=Math.min((n-st)/dur,1),e=1-Math.pow(1-p,4),v=t*e;
-    el.textContent=(fl?v.toFixed(1):Math.round(v))+s;
-    if(p<1)requestAnimationFrame(tick);else el.textContent=t+s;}
-  requestAnimationFrame(tick);
-}
-const co=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&!e.target.dataset.done){e.target.dataset.done=1;animC(e.target);}});},{threshold:.5});
-document.querySelectorAll('.cnt').forEach(el=>co.observe(el));
-
-/*  SKILL BARS  */
-const bo=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){
-  e.target.querySelectorAll('.skb-f').forEach(b=>setTimeout(()=>{b.style.width=b.dataset.w+'%';},140));
-  e.target.querySelectorAll('.pbf').forEach(b=>setTimeout(()=>{b.style.width=b.dataset.w+'%';},200));
-}});},{threshold:.15});
-document.querySelectorAll('.skb,.cbox').forEach(el=>bo.observe(el));
-
-/*  RESUME SELECTOR  */
-document.querySelectorAll('.ro').forEach(opt=>{
-  opt.addEventListener('click',()=>{
-    document.querySelectorAll('.ro').forEach(o=>o.classList.remove('sel'));
-    opt.classList.add('sel');
-    const f=opt.dataset.file, n=opt.dataset.name;
-    document.getElementById('rdl').href=f;
-    document.getElementById('rdl').download=n;
-    document.getElementById('rpv').href=f;
-  });
-});
-
-
-/*  PROJECT SELECTOR  */
-document.querySelectorAll('.proj-sel-card').forEach(card=>{
-  card.addEventListener('click',()=>{
-    const proj=card.dataset.proj;
-    document.querySelectorAll('.proj-sel-card').forEach(c=>c.classList.remove('active'));
-    document.querySelectorAll('.proj-detail').forEach(d=>d.classList.remove('active'));
-    card.classList.add('active');
-    const detail=document.getElementById('detail-'+proj);
-    if(detail)detail.classList.add('active');
-  });
-});
-
-
-/*  FOOTER YEAR  */
-const yEl=document.getElementById('yr');if(yEl)yEl.textContent=new Date().getFullYear();
-
-/*  CONTACT FORM (Formspree)  */
-const form=document.getElementById('contact-form');
-const btn=document.getElementById('ef-btn');
-const msg=document.getElementById('ef-msg');
-if(form){
-  form.addEventListener('submit',async(e)=>{
-    e.preventDefault();
-    btn.disabled=true;btn.textContent='Sending...';
-    msg.textContent='';msg.className='ef-msg';
-    try{
-      const res=await fetch(form.action,{
-        method:'POST',
-        body:new FormData(form),
-        headers:{Accept:'application/json'}
-      });
-      if(res.ok){
-        msg.textContent='Message sent! I will get back to you soon.';
-        msg.className='ef-msg ef-ok';
-        form.reset();
-      } else {
-        const d=await res.json();
-        throw new Error(d.errors?d.errors.map(er=>er.message).join(', '):'Something went wrong');
-      }
-    } catch(err){
-      msg.textContent='Could not send - email mainalisuyog0@gmail.com directly.';
-      msg.className='ef-msg ef-err';
-    }
-    btn.disabled=false;btn.textContent='Send Message';
-  });
-}
-
-/*  CHARTS  */
-(function initCharts(){
-  if(typeof Chart==='undefined'){setTimeout(initCharts,80);return;}
-  const tc='rgba(255,255,255,.28)',gc='rgba(255,255,255,.05)';
-  const LIME='#c6f135',TEAL='#2dd4bf',ORG='#fb923c',PUR='#a78bfa',RED='#f87171';
-  const mono={family:'DM Mono',size:9};
-
-  /* === CHART 1: ETL Evolution === */
-  /* Shows the real story: Python manual → Alteryx → PySpark → Streaming (projected) */
-  const ETL_DATA={
-    labels:['Python\n(manual)','Alteryx\nETL','PySpark\n(EMR)','PySpark+dbt\n(optimized)','Projected\n(Streaming)'],
-    datasets:[
-      {
-        label:'Processing time per 1M records (min)',
-        data:[45,22,8,3,0.5],
-        borderColor:LIME,backgroundColor:LIME+'22',
-        tension:.3,fill:true,pointRadius:5,pointBackgroundColor:LIME,
-        pointHoverRadius:7,yAxisID:'y'
-      },
-      {
-        label:'Pipeline failure rate (%)',
-        data:[18,12,7,3,1.5],
-        borderColor:RED,backgroundColor:'transparent',
-        tension:.3,borderDash:[5,4],pointRadius:4,pointBackgroundColor:RED,yAxisID:'y2'
-      }
-    ]
-  };
-
-  /* === CHART 2: Data Retrieval Evolution === */
-  const LAT_DATA={
-    labels:['Local\nDownload','Live API\n(FFIEC)','PostgreSQL\n(cached)','DuckDB\n+R2'],
-    datasets:[{
-      label:'Query/retrieval time (seconds)',
-      data:[900,12.5,2.1,0.18],
-      backgroundColor:[ORG+'cc',RED+'cc',TEAL+'cc',LIME+'cc'],
-      borderRadius:3
-    }]
-  };
-
-  /* === CHART 3: Throughput current vs projected === */
-  const PERF_DATA={
-    labels:['Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr\n(proj)','May\n(proj)'],
-    datasets:[
-      {label:'Current TB/day',data:[7.2,7.8,8.1,9.0,9.4,9.8,10.1,10.3,null,null],
-       borderColor:LIME,backgroundColor:LIME+'18',tension:.4,fill:true,pointRadius:3,pointBackgroundColor:LIME},
-      {label:'Projected TB/day',data:[null,null,null,null,null,null,null,10.3,12.5,15.2],
-       borderColor:LIME,backgroundColor:LIME+'0a',tension:.4,fill:true,pointRadius:3,
-       pointBackgroundColor:LIME,borderDash:[5,4]},
-      {label:'Pipeline jobs/day',data:[180,195,205,220,228,235,242,250,null,null],
-       borderColor:TEAL,backgroundColor:'transparent',tension:.4,pointRadius:3,
-       pointBackgroundColor:TEAL,yAxisID:'y2'},
-      {label:'Projected jobs/day',data:[null,null,null,null,null,null,null,250,310,380],
-       borderColor:TEAL,backgroundColor:'transparent',tension:.4,pointRadius:3,
-       pointBackgroundColor:TEAL,yAxisID:'y2',borderDash:[5,4]}
-    ]
-  };
-
-  let mChart=null;
-  const chartDataMap={etl:ETL_DATA,lat:LAT_DATA,perf:PERF_DATA};
-
-  function buildMain(type){
-    if(mChart)mChart.destroy();
-    const canvas=document.getElementById('mc');if(!canvas)return;
-    let cfg;
-
-    if(type==='etl'){
-      cfg={type:'line',data:ETL_DATA,options:{
-        responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:false},
-          annotation:{annotations:{
-            projected:{type:'box',xMin:3.5,xMax:4.5,backgroundColor:'rgba(198,241,53,.05)',borderColor:'rgba(198,241,53,.2)',borderWidth:1,label:{display:true,content:'Projected',color:'rgba(198,241,53,.6)',font:{family:'DM Mono',size:9}}}
-          }}
-        },
-        scales:{
-          x:{ticks:{color:tc,font:mono},grid:{color:gc}},
-          y:{ticks:{color:tc,font:mono,callback:v=>v+'min'},grid:{color:gc},title:{display:true,text:'Processing time (min)',color:tc,font:mono}},
-          y2:{position:'right',ticks:{color:tc,font:mono,callback:v=>v+'%'},grid:{display:false}}
-        }
-      }};
-    } else if(type==='lat'){
-      cfg={type:'bar',data:LAT_DATA,options:{
-        responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:false}},
-        scales:{
-          x:{ticks:{color:tc,font:mono},grid:{display:false}},
-          y:{ticks:{color:tc,font:mono,callback:v=>v>=60?Math.round(v/60)+'min':v+'s'},grid:{color:gc},type:'logarithmic'}
-        }
-      }};
-    } else {
-      cfg={type:'line',data:PERF_DATA,options:{
-        responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:false}},
-        scales:{
-          x:{ticks:{color:tc,font:mono},grid:{color:gc}},
-          y:{ticks:{color:tc,font:mono,callback:v=>v+'TB'},grid:{color:gc}},
-          y2:{position:'right',ticks:{color:tc,font:mono},grid:{display:false}}
-        }
-      }};
-    }
-    mChart=new Chart(canvas,cfg);
-
-    const leg=document.getElementById('mc-leg');
-    const datasets=(type==='etl'?ETL_DATA:type==='lat'?LAT_DATA:PERF_DATA).datasets;
-    if(leg)leg.innerHTML=datasets.map(ds=>{
-      const dash=ds.borderDash?'border-top:2px dashed '+ds.borderColor+';background:transparent':'background:'+ds.borderColor;
-      return `<span class="cl"><span class="clsw" style="${dash}"></span>${ds.label}</span>`;
-    }).join('');
-  }
-  buildMain('etl');
-
-  document.querySelectorAll('.ct').forEach(tab=>{
-    tab.addEventListener('click',()=>{
-      document.querySelectorAll('.ct').forEach(t=>t.classList.remove('on'));
-      tab.classList.add('on');
-      buildMain(tab.dataset.chart);
-    });
-  });
-
-  /* Chart 2: Data retrieval (bar, log scale) */
-  const lc=document.getElementById('lc');
-  if(lc)new Chart(lc,{type:'bar',data:{
-    labels:['Local Download','Live FFIEC API','PostgreSQL cached','DuckDB + R2'],
-    datasets:[{data:[900,12.5,2.1,0.18],backgroundColor:[ORG+'cc',RED+'cc',TEAL+'cc',LIME+'cc'],borderRadius:4,label:'seconds'}]
-  },options:{
-    responsive:true,maintainAspectRatio:false,
-    plugins:{legend:{display:false}},
-    scales:{
-      x:{ticks:{color:tc,font:mono},grid:{display:false}},
-      y:{ticks:{color:tc,font:mono,callback:v=>v>=60?Math.round(v/60)+'min':v+'s'},grid:{color:gc},type:'logarithmic'}
-    }
-  }});
-
-  /* Chart 3: Throughput current vs projected */
-  const ic=document.getElementById('ic');
-  if(ic)new Chart(ic,{type:'bar',data:{
-    labels:['Throughput↑','Latency↓','Failures↓','Errors↓','Prep time↓','Manual↓'],
-    datasets:[
-      {label:'Achieved',data:[42,99,60,40,40,70],backgroundColor:LIME+'cc',borderRadius:3},
-      {label:'Projected',data:[[42,80],[99,99],[60,75],[40,55],[40,60],[70,85]],backgroundColor:TEAL+'66',borderRadius:3,borderDash:[4,3]}
-    ]
-  },options:{
-    responsive:true,maintainAspectRatio:false,
-    indexAxis:'y',
-    plugins:{legend:{display:false}},
-    scales:{
-      x:{ticks:{color:tc,font:mono,callback:v=>v+'%'},grid:{color:gc},max:100},
-      y:{ticks:{color:tc,font:mono},grid:{display:false}}
-    }
-  }});
-
-  /* Chart 4: Skill radar */
-  const rc=document.getElementById('rc');
-  if(rc)new Chart(rc,{type:'radar',data:{
-    labels:['Big Data','Cloud','Modeling','ML/AI','Streaming','DevOps','Analytics'],
-    datasets:[{data:[97,90,93,78,85,80,82],borderColor:LIME,backgroundColor:LIME+'15',pointBackgroundColor:LIME,pointRadius:3,label:'Depth'}]
-  },options:{
-    responsive:true,maintainAspectRatio:false,
-    plugins:{legend:{display:false}},
-    scales:{r:{ticks:{display:false},grid:{color:gc},pointLabels:{color:tc,font:mono},min:0,max:100,angleLines:{color:gc}}}
-  }});
-})();
-</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
 </body>
 </html>
