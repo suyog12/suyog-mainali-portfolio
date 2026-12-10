@@ -29,7 +29,7 @@
 <meta name="theme-color" content="#18191b">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Person","@id":"https://suyogmainali.com.np/#person","name":"Suyog Mainali","url":"https://suyogmainali.com.np/","image":"https://suyogmainali.com.np/images/suyog-portrait.jpg","jobTitle":"Automation Engineer, Integrations","description":"Client implementation and data engineer. Works with Zakipoint Health clients on implementation and renewal and builds the automation each one needs; eight years in healthcare data and AI; teaches Understanding Data part-time at Ace in Kathmandu.","worksFor":[{"@type":"Organization","name":"Zakipoint Health"},{"@type":"EducationalOrganization","name":"Ace International Business School"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"William & Mary, Mason School of Business"},{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology"}],"address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"knowsAbout":["Client implementation","Data engineering","Client renewal","Stakeholder management","System integration","Workflow automation","Data pipelines","API integration","Python","FastAPI","Healthcare data","HL7","FHIR","LangGraph","Teaching data literacy"],"sameAs":["https://www.linkedin.com/in/suyog41/","https://github.com/suyog12"]},
+{"@type":"Person","@id":"https://suyogmainali.com.np/#person","name":"Suyog Mainali","url":"https://suyogmainali.com.np/","image":"https://suyogmainali.com.np/images/suyog-portrait.jpg","jobTitle":"Automation Engineer, Integrations","description":"Client implementation and data engineer. Builds and deploys the Python automations and AI agents behind client implementation, renewal and account management at Zakipoint Health; eight years in healthcare data and AI; teaches Understanding Data part-time at Ace in Kathmandu.","worksFor":[{"@type":"Organization","name":"Zakipoint Health"},{"@type":"EducationalOrganization","name":"Ace International Business School"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"William & Mary, Mason School of Business"},{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology"}],"address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"knowsAbout":["Client implementation","Data engineering","Client renewal","Stakeholder management","System integration","Workflow automation","Data pipelines","API integration","Python","FastAPI","Healthcare data","HL7","FHIR","LangGraph","Teaching data literacy"],"sameAs":["https://www.linkedin.com/in/suyog41/","https://github.com/suyog12"]},
 {"@type":"WebSite","@id":"https://suyogmainali.com.np/#website","url":"https://suyogmainali.com.np/","name":"Suyog Mainali","inLanguage":"en","publisher":{"@id":"https://suyogmainali.com.np/#person"}}
 ]}
 </script>
@@ -227,7 +227,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
             <div class="menu-col span-3">
               <p class="t-label">Zakipoint Health</p>
               <a href="#work">Client implementation<span>Setup and renewal, automated</span></a>
-              <a href="#sync">Sync service<span>Tickets, comments and files</span></a>
+              <a href="#sync">Automation flow<span>Request to client and team</span></a>
               <a href="#experience">Experience<span>Six roles since 2018</span></a>
             </div>
             <div class="menu-col span-3">
@@ -316,7 +316,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
       <div class="grid">
         <h2 class="span-5" id="work-h">Client implementation and renewal at Zakipoint Health</h2>
         <div class="span-6 start-7 stack-4">
-          <p>I join client calls, learn what each client needs for its implementation and renewal, and solve it with automation. Clients and their implementation managers work in Monday.com, so I build on the tools they already use and connect them to our engineering and data systems, and no client request gets lost on the way.</p>
+          <p>I join client calls, learn what each client needs for its implementation and renewal, and solve it with automation. I build and deploy the Python services and AI agents that run implementation, renewal and account management: they take each client request, do the work, and put the result where people need it. Clients see it on their Monday.com boards, our team picks it up in Jira, and nothing is copied by hand.</p>
           <p class="muted">Where it is going: an integration system of AI agents and client portals that makes implementation, renewal and account management automatic and instant.</p>
           <a class="link" href="experience.html#zakipoint">Read the full role</a>
         </div>
@@ -389,7 +389,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
   <section class="section" id="sync" aria-labelledby="sync-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="sync-h">From client request to delivered work. <span class="muted">One client approval now opens the engineering ticket.</span></h2>
+        <h2 id="sync-h">The automation behind every client request. <span class="muted">Clients see it in Monday.com, the team works it in Jira.</span></h2>
       </div>
       <div class="grid grid--top">
         <ul class="rows span-5">
@@ -399,7 +399,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
           <li><span class="rows__name">Duplicate tickets cleared from live data</span><span class="rows__value">136</span></li>
         </ul>
         <div class="card card--open span-6 start-7">
-          <div class="panel panel--top"><div class="dg" data-diagram='{"layout":"lanes","alt":"A plan change the client approves in its Monday.com workspace goes to the sync service, which opens the engineering epic in Jira, mirrors comments both ways and files the documents in S3.","input":{"label":"Client request","icon":"monday","sub":"Approved"},"core":{"label":"Sync service","icon":"python"},"lanes":[{"label":"Epic opened","icon":"jira","done":true,"sub":"One per plan"},{"label":"Comments mirrored","icon":"jira","done":true,"sub":"Both ways"},{"label":"Files stored","icon":"aws-s3","done":true,"sub":"Client folder"}]}'></div></div>
+          <div class="panel panel--top"><div class="dg" data-diagram='{"layout":"lanes","alt":"A client implementation or renewal request goes to the Python automations and agents, which update the client’s Monday.com board, open the team’s Jira work and file the documents in S3.","input":{"label":"Client request","icon":"ui-hospital","sub":"Setup or renewal"},"core":{"label":"Automations","icon":"python"},"lanes":[{"label":"Client view","icon":"monday","done":true,"sub":"Monday.com"},{"label":"Team work","icon":"jira","done":true,"sub":"Jira"},{"label":"Documents","icon":"aws-s3","done":true,"sub":"Client folder"}]}'></div></div>
         </div>
       </div>
     </div>
@@ -535,7 +535,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
-        <div><h2 id="close-h">Work with Suyog</h2><p class="t-lead">Integration, data engineering or a guest class. Based in Kathmandu, working with U.S. teams.</p></div>
+        <div><h2 id="close-h">Work with Suyog</h2><p class="t-lead">Client automation, data engineering or a guest class. Based in Kathmandu, working with U.S. teams.</p></div>
         <a class="btn btn--primary" href="mailto:mainalisuyog0@gmail.com">Email Suyog<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <p class="close__word" aria-hidden="true">Suyog Mainali</p>
@@ -544,7 +544,7 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
       <div class="grid">
         <div class="span-4 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Suyog Mainali</a>
-          <p class="footer__lede">Integration engineer at Zakipoint Health and part-time lecturer at Ace, Kathmandu.</p>
+          <p class="footer__lede">Client implementation automation at Zakipoint Health and part-time lecturer at Ace, Kathmandu.</p>
         </div>
         <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Zakipoint</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Teaching</h3><ul><li><a href="#teaching">Ace</a></li><li><a href="#education">Education</a></li></ul></div>
