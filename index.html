@@ -394,10 +394,11 @@ footer.closing { padding-bottom: calc(clamp(24px, 3vw, 48px) + var(--bar, 0px));
       </div>
       <div class="grid grid--top">
         <ul class="rows span-5">
-          <li><span class="rows__name">API calls for a 10-row client import</span><span class="rows__value">213 to 22</span></li>
-          <li><span class="rows__name">Unit tests behind each release</span><span class="rows__value">650+</span></li>
-          <li><span class="rows__name">Tagged releases with notes</span><span class="rows__value">25+</span></li>
-          <li><span class="rows__name">Duplicate tickets cleared from live data</span><span class="rows__value">136</span></li>
+          <li><span class="rows__name">Clients moved to the new automation, no data lost</span><span class="rows__value">5</span></li>
+          <li><span class="rows__name">Steps to raise an engineering ticket</span><span class="rows__value">4 to 1–2</span></li>
+          <li><span class="rows__name">Fewer Monday.com calls for the same work</span><span class="rows__value">~90%</span></li>
+          <li><span class="rows__name">Plans with exactly one ticket, 0 duplicates</span><span class="rows__value">3,035</span></li>
+          <li><span class="rows__name">Releases with no client data lost</span><span class="rows__value">34</span></li>
         </ul>
         <div class="card card--open span-6 start-7">
           <div class="panel panel--top"><div class="dg" data-diagram='{"layout":"lanes","alt":"A client implementation or renewal request goes to the Python automations and agents, which update the client’s Monday.com board, open the team’s Jira work and file the documents in S3.","input":{"label":"Client request","icon":"ui-hospital","sub":"Setup or renewal"},"core":{"label":"Automations","icon":"python"},"lanes":[{"label":"Client view","icon":"monday","done":true,"sub":"Monday.com"},{"label":"Team work","icon":"jira","done":true,"sub":"Jira"},{"label":"Documents","icon":"aws-s3","done":true,"sub":"Client folder"}]}'></div></div>

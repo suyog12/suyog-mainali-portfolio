@@ -95,10 +95,10 @@
       <li>Work directly with health-plan clients and their implementation managers on calls, turn each client’s implementation and renewal needs into requirements, propose options with trade-offs and get sign-off before building.</li>
       <li>Built AI agents for client implementation: a group setup agent that configures a client group as soon as its tracking-sheet fields are filled in, and a client request agent that creates client user accounts and sends their account emails.</li>
       <li>Designed the full Jira ticket lifecycle for client work (Epics, tasks, sub-tasks, statuses, hand-offs) and a routing system that sends each customer complaint and bug to the team that owns it.</li>
-      <li>Built and deployed the automation service at the centre of the client flow (Python, FastAPI webhooks, Redis queues, a background worker): one approval click, replacing a four-field step that failed silently, now opens the ticket for clients with 100+ plans, and every change reaches the client’s Monday.com board and the team’s Jira.</li>
-      <li>Moved clients to the new version one at a time with a tested rollback path; owned clean-up incidents on live client data with dry runs and backups: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
-      <li>Sized API capacity from real usage, found the main source of waste and wrote the add-on request to the vendor; a 10-row import fell from 213 calls to 22 under a 25,000-calls-a-day limit.</li>
-      <li>650+ unit tests, 25+ versioned releases with notes, manager guides and deployment runbooks.</li>
+      <li>Built and deployed the automation service at the centre of the client flow (Python, FastAPI webhooks, Redis queues): managers now work entirely from Monday.com, and raising an engineering ticket went from 4 manual steps to 1–2 clicks.</li>
+      <li>Moved 5 clients one at a time with no data lost, restoring one within a day at its request; cleaned the largest client to exactly one ticket per plan (3,035 plans, 0 duplicates, 2,051 titles fixed).</li>
+      <li>Cut Monday.com calls for the same work by about 90% (213 to 22 for a 10-row update); traced a monthly overrun (500,000 actions vs 250,000) and sized the contract renewal: 55 seats, 100,000 calls a day.</li>
+      <li>34 releases with no client data lost, 650+ unit tests, manager guides and deployment runbooks.</li>
     </ul>
     <p class="stack">Python 3.12, FastAPI, Redis, SQLite, Monday.com GraphQL, Jira Cloud REST, AWS S3, EC2, GitHub Actions, pytest, MkDocs</p>
   </section>

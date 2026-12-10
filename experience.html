@@ -86,8 +86,11 @@
             <li><strong>Jira ticket lifecycle:</strong> designed the complete flow client work follows in Jira, from Epics to tasks and sub-tasks, with the statuses and hand-offs between teams.</li>
             <li><strong>Complaint and bug routing:</strong> built a system that sends each customer complaint and bug to the team that owns it.</li>
             <li>Built the <strong>automation service at the centre of the client flow</strong> from the ground up: Python with FastAPI webhooks, Redis queues, a background worker and SQLite. Each client change is pushed to the client’s Monday.com board and turned into Jira Epics, Tasks and Bugs for the team automatically, so nobody copies work between the two.</li>
-            <li>Redesigned the approval workflow: creating a ticket used to take <strong>4 field updates per plan</strong> and failed silently. A complete plan now gets its ticket automatically after <strong>one approval click</strong>, across clients with 100+ plans each.</li>
-            <li>Cut API usage under a 25,000-calls-a-day account limit with per-minute pacing, a daily budget guard, client-level batching and combined writes. A 10-row import dropped from <strong>213 calls to 22</strong>.</li>
+            <li>Redesigned the approval workflow: raising a ticket used to take <strong>4 manual steps per plan</strong> and failures went unnoticed. A complete plan now gets its ticket automatically, others in <strong>1–2 clicks</strong> after a manager approves, so project and implementation managers work entirely from Monday.com.</li>
+            <li>Cut Monday.com calls for the same work by <strong>about 90%</strong>: grouping changes took a 10-row update from 213 calls to 42, and reading each plan once took it to <strong>22</strong>, with a daily guard that pauses safely at the limit.</li>
+            <li>Moved <strong>5 clients</strong> to the new automation one at a time with <strong>no data lost</strong>. When one client asked to go back, restored its set-up and 1,152 status values, verified, within a day.</li>
+            <li>Cleaned the largest client’s data to <strong>exactly one ticket per plan across 3,035 plans, 0 duplicates</strong>, correcting 2,051 ticket titles, 907 effective dates and 325 statuses.</li>
+            <li><strong>Cost and contract:</strong> traced a monthly overrun (about 500,000 actions against a 250,000 limit) to the automation itself and built a new way of reading changes that saves about 89% per client, matching every change in trial. Sized the Monday.com contract renewal from real usage: 55 seats, 100,000 calls a day and 500,000 actions a month.</li>
           </ul>
           <div class="more">
             <div class="group">
@@ -111,7 +114,9 @@
               <h4>Tools for operations</h4>
               <ul class="points">
                 <li>A client onboarding and migration tool, <code>setup_client.py</code>, with install, migrate, sync, check, backfill and disable commands. It runs as a dry run by default and aligns each client’s boards with a master template.</li>
-                <li>An admin console with email-code sign-in, an audit log and a plugin-style automation registry, so staff can migrate, connect, pause or roll back client workspaces on the production server.</li>
+                <li>An admin console with email-code sign-in, an audit log and a plugin-style automation registry, so staff can migrate, connect, pause or roll back client workspaces on the production server. Used for all five client moves.</li>
+                <li>A plan intake form for a client with five or more people submitting plans: one plan per submission, required fields and duplicate protection, live two days after the request.</li>
+                <li>Access-request automation: reads access-request PDF forms, opens a complete ticket per request and per user, and closes the request out automatically once every user is set up.</li>
                 <li>Usage and capacity analysis: sized Monday API and integration-action needs from real usage, found the main source of waste (the service triggering its own webhooks) and wrote the add-on request to the vendor.</li>
               </ul>
             </div>
@@ -124,10 +129,18 @@
               </ul>
             </div>
             <div class="group">
+              <h4>Analysis for management</h4>
+              <ul class="points">
+                <li>An impact study of moving every remaining client (25 board pairs): order of moves, risks, steps and a way back for each.</li>
+                <li>Monthly and daily usage analysis by board and cause, with the fix proposed and built.</li>
+                <li>A record of every change made on request with the effort behind it: 94 changes, about 98 hours.</li>
+              </ul>
+            </div>
+            <div class="group">
               <h4>Quality, releases and documentation</h4>
               <ul class="points">
                 <li>Over <strong>650 unit tests</strong> (pytest, fakeredis, mocked APIs) plus live end-to-end suites in a separate test workspace with fictional data, up to 166 scenarios per release.</li>
-                <li>More than 25 versioned releases with notes. The MkDocs documentation site publishes from CI and refuses to publish a release without notes.</li>
+                <li><strong>34 releases</strong> of the new automation with no client data lost, each tested on test boards first. The MkDocs documentation site publishes from CI and refuses to publish a release without notes.</li>
                 <li>Documentation for each reader: guides for project managers, a junior handover guide, deployment and migration runbooks, test reports and Excel reports for operations.</li>
                 <li>Owner from start to finish: gathered requirements from managers, proposed designs with their trade-offs, got approval before changes and guided production deployments step by step.</li>
               </ul>
