@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&display=swap" rel="stylesheet">
 <style>
-  @page { size: A4; margin: 13mm 14mm; }
+  @page { size: A4; margin: 11mm 14mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   :root { --ink: #18191b; --muted: #5b5c5e; --line: #d6d7d9; --accent: #d93a12; }
   html { background: #eff0f1; }
@@ -33,7 +33,10 @@
   .summary { font-size: 9.8pt; }
   .skills { display: grid; grid-template-columns: 31mm 1fr; gap: 2px 10px; }
   .skills dt { font-weight: 600; }
-  .job { margin-top: 8px; break-inside: avoid-page; }
+  .job { margin-top: 8px; }
+  .job__head, h2 { break-after: avoid-page; }
+  .job li { break-inside: avoid; }
+  .job .stack { break-before: avoid-page; }
   .job + .job { padding-top: 8px; border-top: 1px solid var(--line); }
   .job__head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
   .job__title { font-weight: 600; font-size: 10pt; }
@@ -70,7 +73,7 @@
   </header>
 
   <h2>Summary</h2>
-  <p class="summary">A technical engineer who is comfortable in front of clients. Eight years in healthcare data, now working directly with Zakipoint Health’s health-plan clients on implementation and renewal: I learn what each client needs, then build and deploy the Python automations and AI agents that deliver it, and own them through rollout. I am building toward an integration system of AI agents and client portals that makes implementation, renewal and account management automatic and instant. Before that, five years owning the data and AI layer of a U.S. healthcare SaaS under HIPAA and SOC 2, including technical leadership across four teams and mentoring eight engineers, three of them promoted to senior. I also teach Understanding Data, a Glasgow Caledonian University module, part-time at Ace in Kathmandu.</p>
+  <p class="summary">A technical engineer who is comfortable in front of clients. Eight years in healthcare data, now working directly with Zakipoint Health’s health-plan clients on implementation and renewal: I learn what each client needs, then build and deploy the Python automations and AI agents that deliver it, and own them through rollout. I am now designing a full client integration and management system of AI agents and client portals that makes implementation, renewal and account management automatic and instant. Before that, five years owning the data and AI layer of a U.S. healthcare SaaS under HIPAA and SOC 2, including technical leadership across four teams and mentoring eight engineers, three of them promoted to senior. I also teach Understanding Data, a Glasgow Caledonian University module, part-time at Ace in Kathmandu.</p>
 
   <h2>Skills</h2>
   <dl class="skills">
@@ -90,12 +93,12 @@
     <div class="job__head"><p><span class="job__title">Automation Engineer, Integrations</span> <span class="job__org">· Zakipoint Health, full-time</span></p><span class="job__date">Oct 2026 – present</span></div>
     <ul>
       <li>Work directly with health-plan clients and their implementation managers on calls, turn each client’s implementation and renewal needs into requirements, propose options with trade-offs and get sign-off before building.</li>
-      <li>Replaced a four-field approval that failed silently with one approval click that opens the engineering ticket, for clients with 100+ plans each, so client plan changes no longer get lost between teams.</li>
-      <li>Built and deployed the automation service at the centre of the client flow (Python, FastAPI webhooks, Redis queues, a background worker): each client change reaches the client’s Monday.com board and the team’s Jira automatically, with comments, status and documents kept in step.</li>
-      <li>Moved clients to the new version one at a time with a tested rollback path, used when one client asked to return; built setup_client.py so each new client’s boards match the master template from day one.</li>
-      <li>Owned incidents on live client data with dry runs, backups and audit trails: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
+      <li>Built AI agents for client implementation: a group setup agent that configures a client group as soon as its tracking-sheet fields are filled in, and a client request agent that creates client user accounts and sends their account emails.</li>
+      <li>Designed the full Jira ticket lifecycle for client work (Epics, tasks, sub-tasks, statuses, hand-offs) and a routing system that sends each customer complaint and bug to the team that owns it.</li>
+      <li>Built and deployed the automation service at the centre of the client flow (Python, FastAPI webhooks, Redis queues, a background worker): one approval click, replacing a four-field step that failed silently, now opens the ticket for clients with 100+ plans, and every change reaches the client’s Monday.com board and the team’s Jira.</li>
+      <li>Moved clients to the new version one at a time with a tested rollback path; owned clean-up incidents on live client data with dry runs and backups: 136 duplicate tickets removed, 157 stray sub-tasks cleared, 76 Epics merged.</li>
       <li>Sized API capacity from real usage, found the main source of waste and wrote the add-on request to the vendor; a 10-row import fell from 213 calls to 22 under a 25,000-calls-a-day limit.</li>
-      <li>650+ unit tests and 25+ versioned releases with notes; guides for managers, a handover guide for junior staff, and deployment runbooks.</li>
+      <li>650+ unit tests, 25+ versioned releases with notes, manager guides and deployment runbooks.</li>
     </ul>
     <p class="stack">Python 3.12, FastAPI, Redis, SQLite, Monday.com GraphQL, Jira Cloud REST, AWS S3, EC2, GitHub Actions, pytest, MkDocs</p>
   </section>
