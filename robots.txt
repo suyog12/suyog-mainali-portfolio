@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://suyog12.github.io/suyog-mainali-portfolio/sitemap.xml
+Sitemap: https://suyogmainali.com.np/sitemap.xml

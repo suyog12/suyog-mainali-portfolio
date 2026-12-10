@@ -37,7 +37,7 @@ Each page has a description, a canonical URL, Open Graph and Twitter tags, and t
 
 ## Moving to a custom domain
 
-When the `.com.np` domain is approved, replace `https://suyog12.github.io/suyog-mainali-portfolio/` with the new address in `index.html`, `experience.html`, `resume.html`, `sitemap.xml` and `robots.txt`, add a `CNAME` file holding the domain, set the domain under Settings → Pages, and point its DNS at GitHub Pages.
+When the `.com.np` domain is approved, replace `https://suyogmainali.com.np/` with the new address in `index.html`, `experience.html`, `resume.html`, `sitemap.xml` and `robots.txt`, add a `CNAME` file holding the domain, set the domain under Settings → Pages, and point its DNS at GitHub Pages.
 
 ## Updating the résumé PDF
 
